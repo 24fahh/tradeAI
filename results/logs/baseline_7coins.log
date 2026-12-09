@@ -1,0 +1,123 @@
+dataset 7coins: 7 coins (ADAUSDT, BNBUSDT, DOTUSDT, ETHUSDT, LTCUSDT, SOLUSDT, XRPUSDT)
+fit 2017-2022: 122743 trades | choose 2023: 30998 | check 2024: 29602
+(2017-2022 trades still open on 1 Jan 2023 left out of fitting: 240)
+
+[logistic] choosing the cut-off on 2023 (AUC 0.506):
+  top 10% (p >= 0.390)                   3100 trades ( 1051 times) | win  34.5% | avg -0.083R  [-0.17, +0.00]
+  top 20% (p >= 0.371)                   6200 trades ( 1537 times) | win  33.6% | avg -0.127R  [-0.19, -0.06]
+  top 30% (p >= 0.359)                   9300 trades ( 1843 times) | win  33.8% | avg -0.130R  [-0.19, -0.07]
+  top 40% (p >= 0.350)                  12399 trades ( 2020 times) | win  33.3% | avg -0.152R  [-0.20, -0.10]
+  top 50% (p >= 0.342)                  15499 trades ( 2100 times) | win  33.1% | avg -0.159R  [-0.20, -0.12]
+  -> cut-off p >= 0.390 (top 10% of 2023)
+
+[boosting] choosing the cut-off on 2023 (AUC 0.519):
+  top 10% (p >= 0.418)                   3100 trades ( 1020 times) | win  35.4% | avg -0.128R  [-0.22, -0.03]
+  top 20% (p >= 0.391)                   6200 trades ( 1560 times) | win  34.3% | avg -0.162R  [-0.23, -0.09]
+  top 30% (p >= 0.372)                   9300 trades ( 1851 times) | win  34.7% | avg -0.146R  [-0.20, -0.09]
+  top 40% (p >= 0.357)                  12399 trades ( 2000 times) | win  34.5% | avg -0.148R  [-0.20, -0.10]
+  top 50% (p >= 0.345)                  15499 trades ( 2087 times) | win  33.9% | avg -0.160R  [-0.20, -0.11]
+  -> cut-off p >= 0.418 (top 10% of 2023)
+
+=== 2024 (validation), all coins: average result per trade after fees, 95% range ===
+  random entries (4h + daily)           35590 trades ( 2195 times) | win  33.8% | avg -0.143R  [-0.16, -0.13]
+  every trade, no model                 29602 trades ( 2178 times) | win  33.5% | avg -0.133R  [-0.16, -0.10]
+  plain rule: 4h Kumo twist confirmed     178 trades (  153 times) | win  39.9% | avg +0.124R  [-0.11, +0.34]
+  logistic: p >= 0.390                   2760 trades ( 1040 times) | win  35.7% | avg -0.025R  [-0.11, +0.06]  AUC 0.519
+  boosting: p >= 0.418                   2169 trades (  861 times) | win  34.9% | avg -0.076R  [-0.18, +0.03]  AUC 0.512
+
+=== 2024 (validation), ETH only: average result per trade after fees, 95% range ===
+  random entries (4h + daily)            5093 trades ( 2194 times) | win  34.0% | avg -0.158R  [-0.19, -0.13]
+  every trade, no model                  4259 trades ( 1470 times) | win  33.2% | avg -0.160R  [-0.22, -0.10]
+  plain rule: 4h Kumo twist confirmed      23 trades (   23 times) | win  47.8% | avg +0.353R  [-0.28, +0.99]
+  logistic: p >= 0.390                    305 trades (  206 times) | win  35.4% | avg -0.042R  [-0.25, +0.17]  AUC 0.489
+  boosting: p >= 0.418                    307 trades (  204 times) | win  31.9% | avg -0.183R  [-0.40, +0.04]  AUC 0.507
+
+  reference, models trained on ETH only (earlier run):
+    logistic: p >= 0.410                  315 trades | win  33.0% | avg -0.117R | AUC 0.500
+    boosting: p >= 0.436                  750 trades | win  35.7% | avg -0.104R | AUC 0.501
+
+=== 2024: model's top-ranked trades (no cut-off) ===
+  all coins: logistic top 10%            2960 trades ( 1080 times) | win  35.8% | avg -0.024R  [-0.11, +0.06]
+  all coins: logistic top 20%            5920 trades ( 1586 times) | win  35.3% | avg -0.050R  [-0.11, +0.02]
+  all coins: logistic top 30%            8880 trades ( 1861 times) | win  35.3% | avg -0.054R  [-0.11, +0.00]
+  all coins: logistic top 50%           14801 trades ( 2090 times) | win  34.5% | avg -0.086R  [-0.13, -0.04]
+  all coins: boosting top 10%            2960 trades ( 1049 times) | win  35.9% | avg -0.050R  [-0.14, +0.04]
+  all coins: boosting top 20%            5920 trades ( 1543 times) | win  34.5% | avg -0.098R  [-0.16, -0.03]
+  all coins: boosting top 30%            8880 trades ( 1821 times) | win  34.6% | avg -0.099R  [-0.16, -0.04]
+  all coins: boosting top 50%           14801 trades ( 2059 times) | win  34.3% | avg -0.108R  [-0.15, -0.06]
+  ETH only: logistic top 10%              425 trades (  272 times) | win  33.9% | avg -0.092R  [-0.27, +0.09]
+  ETH only: logistic top 20%              851 trades (  508 times) | win  32.9% | avg -0.129R  [-0.26, +0.01]
+  ETH only: logistic top 30%             1277 trades (  708 times) | win  32.6% | avg -0.149R  [-0.26, -0.04]
+  ETH only: logistic top 50%             2129 trades ( 1036 times) | win  31.4% | avg -0.199R  [-0.28, -0.12]
+  ETH only: boosting top 10%              425 trades (  271 times) | win  36.2% | avg -0.051R  [-0.24, +0.15]
+  ETH only: boosting top 20%              851 trades (  486 times) | win  32.5% | avg -0.172R  [-0.31, -0.03]
+  ETH only: boosting top 30%             1277 trades (  670 times) | win  34.5% | avg -0.123R  [-0.25, +0.00]
+  ETH only: boosting top 50%             2129 trades (  992 times) | win  34.3% | avg -0.132R  [-0.23, -0.04]
+
+=== 2024, all coins: what each model took, by source / timeframe / direction ===
+  [logistic]
+                           trades  win_rate  avg_R
+    source   tf direction                         
+    book     1d buy           137     0.285 -0.185
+                sell          355     0.259 -0.281
+             4h buy           213     0.286 -0.250
+                sell          941     0.396  0.061
+    ichimoku 1d buy            94     0.319 -0.082
+                sell          133     0.316 -0.100
+             4h buy           284     0.349 -0.034
+                sell          603     0.415  0.137
+             trades  win_rate  avg_R
+    coin                            
+    ADAUSDT     479     0.420  0.172
+    BNBUSDT     243     0.288 -0.244
+    DOTUSDT     274     0.449  0.277
+    ETHUSDT     305     0.354 -0.042
+    LTCUSDT     350     0.303 -0.202
+    SOLUSDT     540     0.320 -0.115
+    XRPUSDT     569     0.360 -0.039
+  [boosting]
+                           trades  win_rate  avg_R
+    source   tf direction                         
+    book     1d buy           123     0.390  0.136
+                sell          143     0.287 -0.189
+             4h buy           351     0.328 -0.128
+                sell         1003     0.331 -0.173
+    ichimoku 1d buy            69     0.377  0.095
+                sell           44     0.295 -0.146
+             4h buy           211     0.365  0.026
+                sell          225     0.467  0.256
+             trades  win_rate  avg_R
+    coin                            
+    ADAUSDT     365     0.362 -0.039
+    BNBUSDT     272     0.327 -0.146
+    DOTUSDT     257     0.428  0.184
+    ETHUSDT     307     0.319 -0.183
+    LTCUSDT     316     0.326 -0.136
+    SOLUSDT     251     0.398  0.102
+    XRPUSDT     401     0.312 -0.212
+
+=== what the models rely on (measured on 2023, not 2024) ===
+  logistic, largest weights (inputs are scaled, + = more likely to win):
+    cat__direction_buy                       -0.146
+    cat__tf_4h                               -0.140
+    cat__source_book                         -0.138
+    cat__signal_kijun_bounce                 -0.084
+    cat__entry_type_close                    -0.083
+    num__fib                                 +0.079
+    num__ma21_slope_atr                      -0.078
+    num__ret_6                               -0.076
+    cat__coin_BNBUSDT                        -0.074
+    cat__signal_tweezer                      -0.071
+  boosting, AUC lost on 2023 when an input is shuffled:
+    atr_pct                                  +0.0084
+    future_cloud_atr                         +0.0069
+    cloud_thick_atr                          +0.0048
+    fib                                      +0.0047
+    ret_6                                    +0.0047
+    ma21_dist_atr                            +0.0039
+    direction                                +0.0039
+    risk_atr                                 +0.0034
+    ma200_dist_atr                           +0.0032
+    tf                                       +0.0025
+
+Saved results\baseline_7coins_2024.csv and models/baseline_7coins_*.joblib

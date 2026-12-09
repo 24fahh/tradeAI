@@ -1,0 +1,1334 @@
+### pattern ETHUSDT
+ETHUSDT: loaded 1h candles 2017-08-17 04:00:00+00:00 -> 2026-12-09 10:00:00+00:00
+1h: 81631 candles | 120283 trades | no fill 24107 | still open at data end 6 | zero risk 47 | random baseline 161419
+4h: 20408 candles | 31176 trades | no fill 6116 | still open at data end 9 | zero risk 0 | random baseline 40526
+1d: 3402 candles | 4799 trades | no fill 1037 | still open at data end 2 | zero risk 0 | random baseline 6706
+
+=== 1h buy | random: 80788 trades, win rate 32.8%, avg -0.40R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close      9050  32.8%  -0.42R   3102  33.1%  -0.41R   1224  32.8%  -0.45R 
+  doji                        limit50    4074  32.0%  -0.46R   1384  32.7%  -0.43R    575  31.1%  -0.49R 
+  dragonfly_gravestone        close      1880  32.7%  -0.35R    610  32.3%  -0.37R    258  32.2%  -0.39R 
+  dragonfly_gravestone        limit50    1473  31.8%  -0.46R    506  30.2%  -0.50R    210  27.1%  -0.61R 
+  engulfing                   close      7131  33.8%  -0.26R   2548  34.9%  -0.22R*  1147  34.6%  -0.25R 
+  engulfing                   limit50    4933  33.7%  -0.35R   1788  35.4%  -0.29R*   803  33.7%  -0.36R 
+  harami                      close       828  33.3%  -0.28R    205  36.1%  -0.21R    111  33.3%  -0.30R 
+  harami                      limit50     518  30.9%  -0.42R    132  34.1%  -0.32R     65  30.8%  -0.45R 
+  inside_bar_breakout         breakout   7939  31.6%  -0.28R*  2861  32.3%  -0.25R   1235  33.9%  -0.22R 
+  inside_bar_false_breakout   close      5243  33.0%  -0.37R   1867  33.0%  -0.37R    846  32.2%  -0.41R 
+  inside_bar_false_breakout   limit50    2277  31.1%  -0.45R    792  31.4%  -0.44R    361  29.1%  -0.53R 
+  morning_evening_star        close       295  32.9%  -0.16R     75  38.7%  +0.01R     44  34.1%  -0.13R 
+  morning_evening_star        limit50     206  33.5%  -0.20R     57  38.6%  -0.04R     31  35.5%  -0.14R 
+  pin_bar                     close      5068  33.1%  -0.34R   1653  33.4%  -0.33R    698  31.9%  -0.39R 
+  pin_bar                     limit50    4009  32.9%  -0.43R   1364  32.2%  -0.45R    575  29.7%  -0.54R 
+  tweezer                     close      3670  34.4%  -0.33R*  1269  34.0%  -0.34R    588  35.4%  -0.30R 
+  tweezer                     limit50    2436  33.7%  -0.41R    890  34.5%  -0.38R    399  34.8%  -0.38R 
+
+=== 1h sell | random: 80631 trades, win rate 33.4%, avg -0.39R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close      9055  33.2%  -0.42R   2880  32.4%  -0.42R   1234  30.1%  -0.52R*
+  doji                        limit50    3844  31.9%  -0.47R*  1215  32.3%  -0.43R    570  28.9%  -0.56R*
+  dragonfly_gravestone        close      1637  33.1%  -0.35R    482  30.7%  -0.40R    246  30.9%  -0.41R 
+  dragonfly_gravestone        limit50    1290  31.4%  -0.48R    396  30.1%  -0.48R    201  29.4%  -0.53R 
+  engulfing                   close      7088  34.4%  -0.24R   2265  35.2%  -0.20R   1057  34.4%  -0.25R 
+  engulfing                   limit50    4958  32.9%  -0.37R   1565  32.5%  -0.36R    724  33.3%  -0.37R 
+  harami                      close       804  32.7%  -0.35R    174  31.6%  -0.39R     92  35.9%  -0.24R 
+  harami                      limit50     474  32.7%  -0.40R    111  26.1%  -0.61R     58  25.9%  -0.60R 
+  inside_bar_breakout         breakout   7614  31.2%  -0.29R*  2368  31.8%  -0.26R   1058  31.1%  -0.30R 
+  inside_bar_false_breakout   close      5382  33.4%  -0.36R   1694  33.1%  -0.35R    810  32.6%  -0.39R 
+  inside_bar_false_breakout   limit50    2268  32.1%  -0.42R    706  32.4%  -0.39R    343  32.9%  -0.40R 
+  morning_evening_star        close       249  32.5%  -0.19R     57  40.4%  +0.05R     29  34.5%  -0.10R 
+  morning_evening_star        limit50     180  33.3%  -0.23R     39  30.8%  -0.28R     23  21.7%  -0.51R 
+  pin_bar                     close      4299  32.6%  -0.37R   1285  30.0%  -0.44R*   631  30.4%  -0.45R 
+  pin_bar                     limit50    3463  32.4%  -0.46R   1080  31.4%  -0.47R    523  28.9%  -0.57R*
+  tweezer                     close      3994  33.4%  -0.36R   1279  34.6%  -0.31R    605  33.6%  -0.35R 
+  tweezer                     limit50    2654  33.0%  -0.42R    864  32.6%  -0.41R    413  33.7%  -0.40R 
+
+=== 4h buy | random: 20266 trades, win rate 33.2%, avg -0.18R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close      2444  31.2%  -0.25R*   825  32.4%  -0.21R    326  33.7%  -0.16R 
+  doji                        limit50    1135  33.4%  -0.19R    397  36.3%  -0.10R    166  40.4%  +0.02R 
+  dragonfly_gravestone        close       490  28.6%  -0.30R*   179  29.1%  -0.27R     80  26.2%  -0.36R 
+  dragonfly_gravestone        limit50     403  33.7%  -0.18R    148  36.5%  -0.09R     69  36.2%  -0.09R 
+  engulfing                   close      1771  33.7%  -0.12R    630  37.0%  -0.01R    261  34.9%  -0.08R 
+  engulfing                   limit50    1230  32.7%  -0.18R    439  36.7%  -0.06R    180  35.0%  -0.11R 
+  harami                      close       212  37.3%  -0.02R     44  47.7%  +0.28R*    25  40.0%  +0.04R 
+  harami                      limit50     140  37.1%  -0.05R     34  44.1%  +0.14R     20  40.0%  +0.02R 
+  inside_bar_breakout         breakout   2218  34.8%  -0.06R    775  36.6%  +0.00R*   310  36.1%  -0.02R 
+  inside_bar_false_breakout   close      1369  34.0%  -0.14R    460  35.4%  -0.09R    216  36.1%  -0.08R 
+  inside_bar_false_breakout   limit50     631  34.5%  -0.14R    221  37.1%  -0.06R     97  43.3%  +0.12R*
+  morning_evening_star        close        69  37.7%  +0.06R     16  31.2%  -0.14R      8  12.5%  -0.69R 
+  morning_evening_star        limit50      47  40.4%  +0.12R     10  20.0%  -0.49R      6   0.0%  -1.09R 
+  pin_bar                     close      1255  30.6%  -0.23R    430  30.9%  -0.21R    193  34.2%  -0.12R 
+  pin_bar                     limit50    1036  32.9%  -0.20R    356  33.4%  -0.17R    158  35.4%  -0.12R 
+  tweezer                     close       812  33.7%  -0.15R    262  35.9%  -0.09R    130  36.2%  -0.09R 
+  tweezer                     limit50     551  34.1%  -0.17R    197  36.0%  -0.12R     97  35.1%  -0.16R 
+
+=== 4h sell | random: 20260 trades, win rate 33.8%, avg -0.17R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close      2444  33.8%  -0.18R    802  35.5%  -0.13R    321  37.7%  -0.08R 
+  doji                        limit50    1052  33.4%  -0.20R    354  33.1%  -0.21R    153  32.0%  -0.26R 
+  dragonfly_gravestone        close       391  32.2%  -0.20R    135  29.6%  -0.29R     62  27.4%  -0.36R 
+  dragonfly_gravestone        limit50     315  29.8%  -0.30R    110  26.4%  -0.42R     52  26.9%  -0.41R 
+  engulfing                   close      1802  34.5%  -0.09R    590  33.6%  -0.12R    264  30.7%  -0.22R 
+  engulfing                   limit50    1222  32.7%  -0.18R    399  29.1%  -0.28R    174  26.4%  -0.39R*
+  harami                      close       230  30.4%  -0.24R     56  26.8%  -0.34R     26  34.6%  -0.11R 
+  harami                      limit50     159  28.3%  -0.33R     44  29.5%  -0.28R     20  30.0%  -0.26R 
+  inside_bar_breakout         breakout   2060  34.7%  -0.06R    705  38.0%  +0.03R*   336  33.0%  -0.12R 
+  inside_bar_false_breakout   close      1516  33.8%  -0.16R    512  37.3%  -0.05R    233  35.6%  -0.11R 
+  inside_bar_false_breakout   limit50     658  33.7%  -0.17R    214  39.3%  -0.01R    102  35.3%  -0.14R 
+  morning_evening_star        close        60  38.3%  +0.09R     15  40.0%  +0.13R      6  33.3%  -0.07R 
+  morning_evening_star        limit50      39  30.8%  -0.16R      9  11.1%  -0.77R      3   0.0%  -1.11R 
+  pin_bar                     close       988  34.1%  -0.14R    329  37.7%  -0.04R    157  34.4%  -0.14R 
+  pin_bar                     limit50     802  32.7%  -0.22R    268  34.7%  -0.16R    129  32.6%  -0.23R 
+  tweezer                     close       978  33.1%  -0.17R    319  36.4%  -0.08R    148  33.1%  -0.19R 
+  tweezer                     limit50     647  30.1%  -0.28R    224  34.4%  -0.15R    107  32.7%  -0.22R 
+
+=== 1d buy | random: 3354 trades, win rate 34.5%, avg -0.03R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close       396  36.1%  +0.02R    114  34.2%  -0.04R     35  37.1%  +0.05R 
+  doji                        limit50     178  32.0%  -0.10R     58  32.8%  -0.08R     17  35.3%  -0.01R 
+  dragonfly_gravestone        close        81  30.9%  -0.12R     21  28.6%  -0.19R      5  20.0%  -0.46R 
+  dragonfly_gravestone        limit50      59  27.1%  -0.24R     16  18.8%  -0.50R      4  25.0%  -0.31R 
+  engulfing                   close       275  37.1%  +0.07R     86  38.4%  +0.11R     37  40.5%  +0.17R 
+  engulfing                   limit50     186  34.4%  -0.02R     62  32.3%  -0.09R     27  33.3%  -0.06R 
+  harami                      close        27  25.9%  -0.27R      6  16.7%  -0.56R      6  16.7%  -0.56R 
+  harami                      limit50      19  10.5%  -0.74R*     3   0.0%  -1.05R      3   0.0%  -1.05R 
+  inside_bar_breakout         breakout    362  38.1%  +0.11R    112  44.6%  +0.30R*    38  36.8%  +0.07R 
+  inside_bar_false_breakout   close       217  33.6%  -0.06R     68  32.4%  -0.09R     34  29.4%  -0.18R 
+  inside_bar_false_breakout   limit50      81  24.7%  -0.32R     30  20.0%  -0.46R     12  16.7%  -0.56R 
+  morning_evening_star        close        12  25.0%  -0.27R                      -                     -
+  morning_evening_star        limit50       8  37.5%  +0.09R                      -                     -
+  pin_bar                     close       194  37.6%  +0.08R     55  36.4%  +0.04R     18  33.3%  -0.05R 
+  pin_bar                     limit50     144  38.2%  +0.08R     43  39.5%  +0.12R     16  50.0%  +0.44R 
+  tweezer                     close       122  31.1%  -0.12R     27  40.7%  +0.16R     16  43.8%  +0.26R 
+  tweezer                     limit50      87  37.9%  +0.08R     15  33.3%  -0.07R      8  25.0%  -0.31R 
+
+=== 1d sell | random: 3352 trades, win rate 35.1%, avg -0.01R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close       396  36.4%  +0.02R    141  36.2%  +0.02R     48  37.5%  +0.05R 
+  doji                        limit50     152  31.6%  -0.13R     59  27.1%  -0.25R     29  34.5%  -0.03R 
+  dragonfly_gravestone        close        61  44.3%  +0.27R     30  33.3%  -0.05R     13  38.5%  +0.10R 
+  dragonfly_gravestone        limit50      43  23.3%  -0.37R     23  13.0%  -0.67R*    11  18.2%  -0.52R 
+  engulfing                   close       283  35.0%  +0.01R     83  32.5%  -0.07R     29  31.0%  -0.12R 
+  engulfing                   limit50     200  32.0%  -0.10R     57  31.6%  -0.11R     19  21.1%  -0.43R 
+  harami                      close        48  27.1%  -0.25R     10  20.0%  -0.45R      2  50.0%  +0.43R 
+  harami                      limit50      35  28.6%  -0.21R      8  25.0%  -0.30R      1   0.0%  -1.07R 
+  inside_bar_breakout         breakout    345  36.8%  +0.07R    115  42.6%  +0.24R     42  38.1%  +0.10R 
+  inside_bar_false_breakout   close       215  37.2%  +0.05R     66  33.3%  -0.06R     28  28.6%  -0.21R 
+  inside_bar_false_breakout   limit50      84  34.5%  -0.04R     26  30.8%  -0.15R     11  18.2%  -0.54R 
+  morning_evening_star        close        14  35.7%  +0.04R      4  25.0%  -0.28R      2   0.0%  -1.02R 
+  morning_evening_star        limit50       8  50.0%  +0.46R      3  33.3%  -0.04R      1   0.0%  -1.02R 
+  pin_bar                     close       129  31.8%  -0.11R     51  35.3%  +0.00R     20  35.0%  -0.01R 
+  pin_bar                     limit50     103  27.2%  -0.26R     41  24.4%  -0.34R     18  27.8%  -0.24R 
+  tweezer                     close       135  32.6%  -0.08R     38  39.5%  +0.13R     14  35.7%  +0.00R 
+  tweezer                     limit50     100  27.0%  -0.26R     25  28.0%  -0.23R      9  11.1%  -0.73R 
+
+  cells: trades, win rate, average result in R after fees (+1R = gained what was risked).  * = win rate differs from random with |z| > 2
+
+Saved data/ethusdt_book_setups_2017_2026.csv, results/ethusdt_book_summary_2017_2026.csv, results/ethusdt_book_by_year_2017_2026.csv
+Chart saved -> F:\ml project\results\ethusdt_book_patterns_2017_2026.png
+### ichimoku ETHUSDT
+ETHUSDT: loaded 1h candles 2017-08-17 04:00:00+00:00 -> 2026-12-09 10:00:00+00:00  |  Ichimoku 9/26/52
+1h: 16465 trades | kijun on wrong side 2095 | still open at data end 31
+4h: 3839 trades | kijun on wrong side 495 | still open at data end 4
+1d: 551 trades | kijun on wrong side 63 | still open at data end 0
+
+=== 1h buy | random: 80788 trades, win rate 32.8%, avg -0.40R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce     4171  31.9%  -0.45R   2264  32.0%  -0.43R        0.57%
+  kumo_breakout    1650  34.4%  -0.22R    628  34.9%  -0.16R        1.17%
+  kumo_twist        949  33.5%  -0.22R    479  36.3%  -0.06R        1.37%
+  tk_cross         1741  34.5%  -0.25R    518  36.9%  -0.12R        0.98%
+
+=== 1h sell | random: 80631 trades, win rate 33.4%, avg -0.39R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce     3775  33.2%  -0.40R   2221  34.4%  -0.33R        0.59%
+  kumo_breakout    1572  35.3%  -0.20R    656  36.4%  -0.13R        1.16%
+  kumo_twist        914  35.2%  -0.17R    457  38.1%  -0.02R*       1.30%
+  tk_cross         1693  33.8%  -0.28R    510  34.9%  -0.19R        0.94%
+
+=== 4h buy | random: 20266 trades, win rate 33.2%, avg -0.18R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce      936  33.9%  -0.16R    492  35.2%  -0.11R        1.26%
+  kumo_breakout     368  37.2%  +0.00R    132  37.9%  +0.05R        2.42%
+  kumo_twist        219  38.8%  +0.07R    108  40.7%  +0.15R        2.91%
+  tk_cross          418  36.6%  -0.02R    129  35.7%  -0.02R        2.21%
+
+=== 4h sell | random: 20260 trades, win rate 33.8%, avg -0.17R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce      906  33.7%  -0.18R    524  34.7%  -0.14R        1.22%
+  kumo_breakout     363  32.5%  -0.13R    142  35.2%  -0.03R        2.71%
+  kumo_twist        223  41.3%  +0.14R*   100  48.0%  +0.38R*       3.10%
+  tk_cross          406  34.2%  -0.10R    109  33.0%  -0.13R        2.14%
+
+=== 1d buy | random: 3354 trades, win rate 34.5%, avg -0.03R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce      149  44.3%  +0.27R*   101  50.5%  +0.46R*       3.75%
+  kumo_breakout      50  42.0%  +0.23R     23  47.8%  +0.40R        6.99%
+  kumo_twist         26  53.8%  +0.58R*    14  57.1%  +0.69R        8.90%
+  tk_cross           59  39.0%  +0.13R     18  44.4%  +0.29R        5.95%
+
+=== 1d sell | random: 3352 trades, win rate 35.1%, avg -0.01R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce      123  45.5%  +0.30R*    81  43.2%  +0.23R        3.46%
+  kumo_breakout      54  46.3%  +0.36R     27  40.7%  +0.19R        7.95%
+  kumo_twist         28  35.7%  +0.04R     14  42.9%  +0.27R        9.10%
+  tk_cross           62  29.0%  -0.17R     11   9.1%  -0.75R        6.08%
+
+  cells: trades, win rate, average result in R after fees.  * = |z| > 2 vs random win rate
+
+Saved data/ethusdt_ichimoku_setups_2017_2026.csv, results/ethusdt_ichimoku_summary_2017_2026.csv, results/ethusdt_ichimoku_by_year_2017_2026.csv
+Chart saved -> F:\ml project\results\ethusdt_ichimoku_2017_2026.png
+### pattern BNBUSDT
+BNBUSDT: loaded 1h candles 2017-11-06 03:00:00+00:00 -> 2026-12-09 11:00:00+00:00
+1h: 79689 candles | 110724 trades | no fill 20890 | still open at data end 8 | zero risk 95 | random baseline 155798
+4h: 19923 candles | 28503 trades | no fill 5446 | still open at data end 11 | zero risk 3 | random baseline 39367
+1d: 3321 candles | 4608 trades | no fill 983 | still open at data end 3 | zero risk 0 | random baseline 6533
+
+=== 1h buy | random: 78295 trades, win rate 32.6%, avg -0.43R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close      8346  32.0%  -0.48R   2858  31.8%  -0.47R   1145  31.8%  -0.48R 
+  doji                        limit50    3979  32.0%  -0.50R   1357  32.1%  -0.48R    595  32.9%  -0.47R 
+  dragonfly_gravestone        close      1960  31.8%  -0.41R    664  30.4%  -0.44R    305  28.9%  -0.50R 
+  dragonfly_gravestone        limit50    1602  33.8%  -0.45R    557  34.3%  -0.42R    257  35.0%  -0.41R 
+  engulfing                   close      6203  32.4%  -0.30R   2243  32.2%  -0.30R   1028  34.2%  -0.24R 
+  engulfing                   limit50    4329  32.8%  -0.40R   1595  31.8%  -0.41R    736  34.8%  -0.34R 
+  harami                      close       827  31.0%  -0.41R    214  27.1%  -0.53R    109  27.5%  -0.51R 
+  harami                      limit50     514  27.8%  -0.57R*   132  28.0%  -0.57R     67  34.3%  -0.35R 
+  inside_bar_breakout         breakout   6830  31.3%  -0.28R*  2460  31.7%  -0.26R   1075  32.4%  -0.24R 
+  inside_bar_false_breakout   close      4239  32.5%  -0.39R   1520  31.6%  -0.40R    735  31.3%  -0.42R 
+  inside_bar_false_breakout   limit50    1875  31.1%  -0.46R    704  28.4%  -0.51R*   346  28.6%  -0.51R 
+  morning_evening_star        close       272  33.1%  -0.17R     76  25.0%  -0.42R     38  26.3%  -0.38R 
+  morning_evening_star        limit50     185  33.5%  -0.24R     57  36.8%  -0.12R     26  34.6%  -0.17R 
+  pin_bar                     close      5338  32.3%  -0.39R   1792  30.7%  -0.43R    832  29.1%  -0.49R*
+  pin_bar                     limit50    4273  33.1%  -0.47R   1476  32.4%  -0.48R    695  33.2%  -0.46R 
+  tweezer                     close      3691  32.9%  -0.38R   1234  30.8%  -0.42R    613  32.8%  -0.35R 
+  tweezer                     limit50    2412  32.1%  -0.48R    819  30.0%  -0.52R    428  30.6%  -0.51R 
+
+=== 1h sell | random: 77503 trades, win rate 33.9%, avg -0.40R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close      8311  33.7%  -0.44R   2617  33.4%  -0.45R   1123  32.7%  -0.50R 
+  doji                        limit50    3280  31.8%  -0.51R*   989  30.5%  -0.54R*   458  31.0%  -0.57R 
+  dragonfly_gravestone        close      1339  32.6%  -0.40R    398  32.2%  -0.41R    201  29.9%  -0.52R 
+  dragonfly_gravestone        limit50    1078  31.7%  -0.52R    327  29.7%  -0.57R    165  30.3%  -0.61R 
+  engulfing                   close      7053  34.0%  -0.28R   2193  35.9%  -0.21R   1102  35.3%  -0.24R 
+  engulfing                   limit50    4902  33.5%  -0.39R   1514  33.9%  -0.37R    770  33.6%  -0.40R 
+  harami                      close       702  33.0%  -0.38R    156  32.7%  -0.41R     66  27.3%  -0.56R 
+  harami                      limit50     376  29.0%  -0.52R*    83  30.1%  -0.47R     42  26.2%  -0.59R 
+  inside_bar_breakout         breakout   6616  30.6%  -0.30R*  1960  32.9%  -0.23R    901  30.5%  -0.32R*
+  inside_bar_false_breakout   close      4373  35.4%  -0.33R*  1255  35.9%  -0.30R    626  34.5%  -0.36R 
+  inside_bar_false_breakout   limit50    1725  32.0%  -0.45R    500  31.4%  -0.44R    253  31.2%  -0.46R 
+  morning_evening_star        close       283  27.6%  -0.34R*    53  24.5%  -0.43R     25  28.0%  -0.32R 
+  morning_evening_star        limit50     204  29.9%  -0.34R     38  28.9%  -0.35R     20  35.0%  -0.14R 
+  pin_bar                     close      3698  33.2%  -0.39R   1085  32.8%  -0.39R    549  32.8%  -0.41R 
+  pin_bar                     limit50    2976  31.6%  -0.53R*   885  30.6%  -0.55R*   449  32.7%  -0.51R 
+  tweezer                     close      4252  34.5%  -0.34R   1322  34.7%  -0.32R    637  34.1%  -0.36R 
+  tweezer                     limit50    2681  33.1%  -0.44R    830  35.7%  -0.36R    397  34.8%  -0.43R 
+
+=== 4h buy | random: 19756 trades, win rate 33.0%, avg -0.20R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close      2186  32.8%  -0.22R    800  36.0%  -0.11R    342  37.1%  -0.08R 
+  doji                        limit50    1048  31.6%  -0.26R    368  33.4%  -0.20R    177  31.1%  -0.28R 
+  dragonfly_gravestone        close       480  31.2%  -0.22R    184  32.1%  -0.18R     89  30.3%  -0.25R 
+  dragonfly_gravestone        limit50     382  30.9%  -0.27R    141  29.1%  -0.32R     68  23.5%  -0.49R 
+  engulfing                   close      1563  32.0%  -0.17R    604  32.5%  -0.15R    280  35.0%  -0.08R 
+  engulfing                   limit50    1111  31.1%  -0.24R    446  31.2%  -0.23R    201  32.8%  -0.19R 
+  harami                      close       186  34.4%  -0.12R     48  33.3%  -0.16R     26  26.9%  -0.37R 
+  harami                      limit50     131  32.8%  -0.20R     37  29.7%  -0.31R     23  21.7%  -0.56R 
+  inside_bar_breakout         breakout   1930  33.9%  -0.09R    752  37.4%  +0.02R*   358  39.9%  +0.09R*
+  inside_bar_false_breakout   close      1148  31.8%  -0.22R    445  34.4%  -0.13R    205  40.0%  +0.02R*
+  inside_bar_false_breakout   limit50     540  31.1%  -0.25R    199  33.2%  -0.17R     80  37.5%  -0.05R 
+  morning_evening_star        close        69  34.8%  -0.02R     18  55.6%  +0.60R*     6  50.0%  +0.42R 
+  morning_evening_star        limit50      53  39.6%  +0.10R     13  53.8%  +0.52R      4  50.0%  +0.40R 
+  pin_bar                     close      1295  30.9%  -0.24R    480  34.4%  -0.12R    222  32.9%  -0.18R 
+  pin_bar                     limit50    1031  32.7%  -0.23R    378  36.8%  -0.10R    172  34.3%  -0.18R 
+  tweezer                     close       855  32.0%  -0.22R    309  31.1%  -0.24R    175  32.6%  -0.20R 
+  tweezer                     limit50     575  33.0%  -0.22R    213  31.9%  -0.25R    124  37.9%  -0.08R 
+
+=== 4h sell | random: 19611 trades, win rate 33.9%, avg -0.18R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close      2183  33.6%  -0.20R    676  36.1%  -0.13R    285  30.2%  -0.33R 
+  doji                        limit50     876  34.0%  -0.20R    254  39.4%  -0.04R    119  34.5%  -0.21R 
+  dragonfly_gravestone        close       333  34.5%  -0.15R     96  34.4%  -0.15R     40  27.5%  -0.39R 
+  dragonfly_gravestone        limit50     272  35.3%  -0.17R     80  36.2%  -0.13R     33  27.3%  -0.42R 
+  engulfing                   close      1787  35.8%  -0.06R    528  38.6%  +0.02R*   256  35.9%  -0.07R 
+  engulfing                   limit50    1244  36.1%  -0.10R    383  39.7%  +0.01R*   192  38.0%  -0.04R 
+  harami                      close       201  26.9%  -0.36R*    35  28.6%  -0.31R     21  33.3%  -0.16R 
+  harami                      limit50     129  28.7%  -0.33R     26  26.9%  -0.37R     15  33.3%  -0.17R 
+  inside_bar_breakout         breakout   1797  33.7%  -0.10R    527  36.6%  -0.01R    250  36.0%  -0.04R 
+  inside_bar_false_breakout   close      1271  34.6%  -0.14R    370  34.1%  -0.16R    178  34.3%  -0.16R 
+  inside_bar_false_breakout   limit50     499  36.1%  -0.11R    151  40.4%  +0.02R     77  37.7%  -0.07R 
+  morning_evening_star        close        63  28.6%  -0.23R     13  30.8%  -0.14R      5   0.0%  -1.06R 
+  morning_evening_star        limit50      45  28.9%  -0.26R     11  27.3%  -0.26R      5   0.0%  -1.08R 
+  pin_bar                     close       832  34.3%  -0.16R    224  37.1%  -0.08R    113  28.3%  -0.37R 
+  pin_bar                     limit50     675  35.9%  -0.15R    182  39.0%  -0.05R     90  30.0%  -0.35R 
+  tweezer                     close      1035  31.7%  -0.22R    328  31.7%  -0.23R    154  32.5%  -0.22R 
+  tweezer                     limit50     678  33.2%  -0.20R    208  33.2%  -0.19R    102  33.3%  -0.20R 
+
+=== 1d buy | random: 3270 trades, win rate 35.9%, avg +0.01R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close       369  34.1%  -0.05R    135  28.9%  -0.20R     62  33.9%  -0.05R 
+  doji                        limit50     182  32.4%  -0.10R     73  26.0%  -0.29R     31  29.0%  -0.20R 
+  dragonfly_gravestone        close        80  40.0%  +0.14R     29  31.0%  -0.13R     15  33.3%  -0.06R 
+  dragonfly_gravestone        limit50      60  36.7%  +0.03R     25  28.0%  -0.23R     13  23.1%  -0.38R 
+  engulfing                   close       233  36.5%  +0.05R     77  36.4%  +0.05R     36  38.9%  +0.12R 
+  engulfing                   limit50     154  37.0%  +0.05R     55  40.0%  +0.14R     24  50.0%  +0.44R 
+  harami                      close        38  31.6%  -0.11R     12  41.7%  +0.21R      9  44.4%  +0.28R 
+  harami                      limit50      24  29.2%  -0.19R      9  33.3%  -0.05R      6  33.3%  -0.06R 
+  inside_bar_breakout         breakout    334  40.4%  +0.17R    119  43.7%  +0.27R     61  45.9%  +0.33R 
+  inside_bar_false_breakout   close       207  34.3%  -0.04R     77  32.5%  -0.09R     35  31.4%  -0.12R 
+  inside_bar_false_breakout   limit50      89  27.0%  -0.26R     32  21.9%  -0.41R     13  23.1%  -0.38R 
+  morning_evening_star        close         8  12.5%  -0.65R      3   0.0%  -1.02R      1   0.0%  -1.02R 
+  morning_evening_star        limit50       6   0.0%  -1.04R      3   0.0%  -1.03R      1   0.0%  -1.03R 
+  pin_bar                     close       213  35.2%  -0.00R     69  31.9%  -0.10R     32  34.4%  -0.03R 
+  pin_bar                     limit50     164  34.8%  -0.03R     56  30.4%  -0.16R     25  24.0%  -0.35R 
+  tweezer                     close       134  34.3%  -0.04R     41  39.0%  +0.11R     21  33.3%  -0.06R 
+  tweezer                     limit50      85  38.8%  +0.08R     25  36.0%  +0.00R     13  38.5%  +0.08R 
+
+=== 1d sell | random: 3263 trades, win rate 33.7%, avg -0.06R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close       369  34.1%  -0.05R     90  25.6%  -0.32R     38  36.8%  +0.01R 
+  doji                        limit50     134  33.6%  -0.08R     39  25.6%  -0.33R     21  28.6%  -0.25R 
+  dragonfly_gravestone        close        45  31.1%  -0.15R     16  25.0%  -0.35R     11  27.3%  -0.28R 
+  dragonfly_gravestone        limit50      35  34.3%  -0.07R     12  33.3%  -0.12R      8  25.0%  -0.36R 
+  engulfing                   close       299  34.8%  -0.01R     72  27.8%  -0.22R     33  30.3%  -0.15R 
+  engulfing                   limit50     217  36.4%  +0.02R     49  20.4%  -0.46R     24  16.7%  -0.58R 
+  harami                      close        33  30.3%  -0.16R      6  50.0%  +0.42R      2  50.0%  +0.43R 
+  harami                      limit50      16  37.5%  +0.04R      3  33.3%  -0.10R      2  50.0%  +0.42R 
+  inside_bar_breakout         breakout    323  31.6%  -0.09R     83  21.7%  -0.39R*    39  25.6%  -0.28R 
+  inside_bar_false_breakout   close       201  33.3%  -0.07R     55  29.1%  -0.20R     27  37.0%  +0.02R 
+  inside_bar_false_breakout   limit50      74  35.1%  -0.02R     20  40.0%  +0.12R      8  37.5%  +0.02R 
+  morning_evening_star        close        16  18.8%  -0.46R      3   0.0%  -1.02R                      -
+  morning_evening_star        limit50      12  16.7%  -0.54R      2   0.0%  -1.03R                      -
+  pin_bar                     close       108  30.6%  -0.16R     34  23.5%  -0.38R     17  41.2%  +0.14R 
+  pin_bar                     limit50      84  27.4%  -0.27R     26  23.1%  -0.41R     12  25.0%  -0.35R 
+  tweezer                     close       161  35.4%  -0.00R     33  33.3%  -0.07R     11  45.5%  +0.28R 
+  tweezer                     limit50     101  35.6%  -0.00R     16  25.0%  -0.31R      3  33.3%  -0.07R 
+
+  cells: trades, win rate, average result in R after fees (+1R = gained what was risked).  * = win rate differs from random with |z| > 2
+
+Saved data/bnbusdt_book_setups_2017_2026.csv, results/bnbusdt_book_summary_2017_2026.csv, results/bnbusdt_book_by_year_2017_2026.csv
+Chart saved -> F:\ml project\results\bnbusdt_book_patterns_2017_2026.png
+### ichimoku BNBUSDT
+BNBUSDT: loaded 1h candles 2017-11-06 03:00:00+00:00 -> 2026-12-09 11:00:00+00:00  |  Ichimoku 9/26/52
+1h: 16159 trades | kijun on wrong side 1957 | still open at data end 18
+4h: 3984 trades | kijun on wrong side 473 | still open at data end 3
+1d: 602 trades | kijun on wrong side 78 | still open at data end 0
+
+=== 1h buy | random: 78295 trades, win rate 32.6%, avg -0.43R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce     4205  32.0%  -0.48R   2302  33.1%  -0.42R        0.53%
+  kumo_breakout    1686  36.0%  -0.19R*   606  36.6%  -0.13R*       1.10%
+  kumo_twist        929  35.2%  -0.17R    510  34.9%  -0.13R        1.31%
+  tk_cross         1697  32.9%  -0.30R    533  36.2%  -0.16R        0.98%
+
+=== 1h sell | random: 77503 trades, win rate 33.9%, avg -0.40R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce     3568  33.0%  -0.44R   2043  34.0%  -0.39R        0.55%
+  kumo_breakout    1610  33.3%  -0.26R    647  33.1%  -0.24R        1.12%
+  kumo_twist        885  35.1%  -0.18R    461  37.5%  -0.04R        1.20%
+  tk_cross         1579  35.5%  -0.23R    459  39.4%  -0.05R*       0.88%
+
+=== 4h buy | random: 19756 trades, win rate 33.0%, avg -0.20R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce     1120  31.8%  -0.25R    632  33.7%  -0.17R        1.14%
+  kumo_breakout     378  36.0%  -0.04R    134  36.6%  -0.02R        2.45%
+  kumo_twist        231  39.8%  +0.09R*   135  40.7%  +0.15R        2.92%
+  tk_cross          411  34.5%  -0.11R    126  35.7%  -0.07R        1.91%
+
+=== 4h sell | random: 19611 trades, win rate 33.9%, avg -0.18R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce      835  33.2%  -0.22R    502  32.3%  -0.24R        1.09%
+  kumo_breakout     390  32.1%  -0.15R    160  30.0%  -0.20R        2.52%
+  kumo_twist        220  35.5%  -0.04R    124  37.1%  +0.03R        3.27%
+  tk_cross          399  35.1%  -0.09R    128  32.8%  -0.14R        1.74%
+
+=== 1d buy | random: 3270 trades, win rate 35.9%, avg +0.01R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce      192  42.2%  +0.19R    119  43.7%  +0.24R        3.32%
+  kumo_breakout      44  50.0%  +0.45R     24  50.0%  +0.45R        5.20%
+  kumo_twist         31  45.2%  +0.32R     12  41.7%  +0.22R        7.28%
+  tk_cross           63  39.7%  +0.15R     20  35.0%  +0.01R        5.75%
+
+=== 1d sell | random: 3263 trades, win rate 33.7%, avg -0.06R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce      130  29.2%  -0.21R     64  35.9%  +0.00R        2.85%
+  kumo_breakout      52  46.2%  +0.34R     31  54.8%  +0.60R*       6.72%
+  kumo_twist         29  34.5%  +0.00R     14  35.7%  +0.05R        7.81%
+  tk_cross           61  34.4%  -0.01R     22  40.9%  +0.19R        5.34%
+
+  cells: trades, win rate, average result in R after fees.  * = |z| > 2 vs random win rate
+
+Saved data/bnbusdt_ichimoku_setups_2017_2026.csv, results/bnbusdt_ichimoku_summary_2017_2026.csv, results/bnbusdt_ichimoku_by_year_2017_2026.csv
+Chart saved -> F:\ml project\results\bnbusdt_ichimoku_2017_2026.png
+### pattern LTCUSDT
+LTCUSDT: loaded 1h candles 2017-12-13 03:00:00+00:00 -> 2026-12-09 11:00:00+00:00
+1h: 78801 candles | 111570 trades | no fill 21183 | still open at data end 4 | zero risk 57 | random baseline 154721
+4h: 19701 candles | 29066 trades | no fill 5458 | still open at data end 12 | zero risk 4 | random baseline 39045
+1d: 3284 candles | 4527 trades | no fill 917 | still open at data end 11 | zero risk 0 | random baseline 6471
+
+=== 1h buy | random: 77562 trades, win rate 31.5%, avg -0.38R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close      8500  30.9%  -0.42R   2628  30.4%  -0.43R   1105  31.5%  -0.40R 
+  doji                        limit50    3930  31.1%  -0.43R   1203  28.5%  -0.50R*   555  29.9%  -0.46R 
+  dragonfly_gravestone        close      1858  32.0%  -0.32R    576  31.2%  -0.35R    267  32.6%  -0.31R 
+  dragonfly_gravestone        limit50    1470  32.4%  -0.39R    458  26.6%  -0.57R*   207  26.1%  -0.59R 
+  engulfing                   close      6743  30.8%  -0.30R   2235  29.6%  -0.33R   1095  29.3%  -0.34R 
+  engulfing                   limit50    4680  30.3%  -0.39R   1600  29.7%  -0.40R    774  28.3%  -0.45R 
+  harami                      close       778  32.3%  -0.27R    165  29.7%  -0.37R     92  28.3%  -0.41R 
+  harami                      limit50     469  32.2%  -0.31R    106  27.4%  -0.46R     65  27.7%  -0.44R 
+  inside_bar_breakout         breakout   6570  28.6%  -0.32R*  2080  28.1%  -0.32R*   930  28.0%  -0.33R*
+  inside_bar_false_breakout   close      4529  32.1%  -0.32R   1465  30.1%  -0.38R    732  30.7%  -0.36R 
+  inside_bar_false_breakout   limit50    1960  32.8%  -0.32R    631  31.1%  -0.37R    324  29.0%  -0.43R 
+  morning_evening_star        close       254  36.2%  -0.04R     59  27.1%  -0.31R     30  36.7%  -0.02R 
+  morning_evening_star        limit50     160  35.0%  -0.12R     35  14.3%  -0.76R*    19  15.8%  -0.71R 
+  pin_bar                     close      5055  30.9%  -0.36R   1563  29.9%  -0.39R    722  30.7%  -0.37R 
+  pin_bar                     limit50    4028  31.7%  -0.41R   1281  28.6%  -0.51R*   587  27.6%  -0.54R*
+  tweezer                     close      3450  32.3%  -0.33R   1093  31.7%  -0.35R    525  33.9%  -0.29R 
+  tweezer                     limit50    2270  31.8%  -0.40R    760  32.0%  -0.40R    359  33.4%  -0.37R 
+
+=== 1h sell | random: 77159 trades, win rate 33.5%, avg -0.32R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close      8497  33.6%  -0.35R   2824  32.8%  -0.37R   1208  32.4%  -0.39R 
+  doji                        limit50    3410  32.6%  -0.39R   1073  32.2%  -0.39R    507  30.2%  -0.47R 
+  dragonfly_gravestone        close      1450  34.9%  -0.24R    451  33.9%  -0.27R    220  35.9%  -0.22R 
+  dragonfly_gravestone        limit50    1141  34.0%  -0.34R    363  31.7%  -0.40R    179  31.3%  -0.42R 
+  engulfing                   close      6862  32.6%  -0.25R   2324  31.9%  -0.27R   1150  29.7%  -0.34R*
+  engulfing                   limit50    4823  32.2%  -0.34R   1646  30.6%  -0.37R*   831  31.0%  -0.38R 
+  harami                      close       771  36.1%  -0.19R    182  29.1%  -0.41R     80  31.2%  -0.35R 
+  harami                      limit50     450  34.4%  -0.28R    113  23.9%  -0.61R*    49  26.5%  -0.52R 
+  inside_bar_breakout         breakout   6621  30.9%  -0.25R*  2177  32.1%  -0.21R   1011  32.1%  -0.22R 
+  inside_bar_false_breakout   close      4572  34.9%  -0.25R   1579  35.6%  -0.22R    752  33.8%  -0.29R 
+  inside_bar_false_breakout   limit50    1896  33.3%  -0.31R    618  33.5%  -0.30R    302  33.1%  -0.33R 
+  morning_evening_star        close       249  38.6%  +0.02R     59  50.8%  +0.38R*    30  40.0%  +0.08R 
+  morning_evening_star        limit50     176  39.2%  -0.01R     34  38.2%  -0.05R     18  27.8%  -0.32R 
+  pin_bar                     close      4074  34.2%  -0.27R   1296  35.0%  -0.24R    613  36.5%  -0.21R 
+  pin_bar                     limit50    3264  33.9%  -0.35R   1060  32.4%  -0.39R    494  32.2%  -0.41R 
+  tweezer                     close      3997  33.5%  -0.30R   1397  31.6%  -0.34R    698  30.2%  -0.40R 
+  tweezer                     limit50    2613  33.0%  -0.36R    911  31.8%  -0.38R    468  32.5%  -0.38R 
+
+=== 4h buy | random: 19541 trades, win rate 31.7%, avg -0.20R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close      2261  31.8%  -0.21R    646  30.5%  -0.24R    248  34.3%  -0.11R 
+  doji                        limit50    1065  33.7%  -0.15R    302  34.4%  -0.13R    123  37.4%  -0.03R 
+  dragonfly_gravestone        close       449  35.9%  -0.05R    123  33.3%  -0.13R     61  32.8%  -0.14R 
+  dragonfly_gravestone        limit50     363  37.7%  -0.03R*   105  38.1%  -0.02R     51  35.3%  -0.10R 
+  engulfing                   close      1709  30.7%  -0.19R    522  30.1%  -0.19R    265  31.7%  -0.14R 
+  engulfing                   limit50    1193  32.7%  -0.16R    362  34.3%  -0.10R    187  36.4%  -0.04R 
+  harami                      close       205  36.1%  -0.04R     43  23.3%  -0.47R     26  30.8%  -0.26R 
+  harami                      limit50     136  41.2%  +0.09R*    26  38.5%  -0.04R     17  41.2%  +0.04R 
+  inside_bar_breakout         breakout   1954  32.4%  -0.11R    603  30.5%  -0.16R    304  34.2%  -0.06R 
+  inside_bar_false_breakout   close      1247  31.2%  -0.20R    367  25.9%  -0.35R*   189  30.7%  -0.20R 
+  inside_bar_false_breakout   limit50     535  30.5%  -0.24R    157  23.6%  -0.43R*    75  25.3%  -0.37R 
+  morning_evening_star        close        54  35.2%  -0.00R     19  21.1%  -0.43R      9  33.3%  -0.07R 
+  morning_evening_star        limit50      34  35.3%  -0.02R     15  33.3%  -0.08R      6  33.3%  -0.10R 
+  pin_bar                     close      1170  33.0%  -0.14R    321  30.5%  -0.21R    152  32.9%  -0.13R 
+  pin_bar                     limit50     941  34.3%  -0.13R    266  32.3%  -0.19R    122  35.2%  -0.10R 
+  tweezer                     close       798  31.6%  -0.19R    230  28.3%  -0.29R    125  27.2%  -0.33R 
+  tweezer                     limit50     555  31.4%  -0.22R    158  29.7%  -0.27R     83  25.3%  -0.41R 
+
+=== 4h sell | random: 19504 trades, win rate 34.5%, avg -0.12R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close      2259  33.6%  -0.16R    784  32.9%  -0.18R    320  30.6%  -0.26R 
+  doji                        limit50     952  33.1%  -0.18R    329  31.9%  -0.22R    155  31.0%  -0.27R 
+  dragonfly_gravestone        close       340  28.2%  -0.29R*   108  28.7%  -0.29R     54  25.9%  -0.39R 
+  dragonfly_gravestone        limit50     280  34.6%  -0.13R     92  32.6%  -0.21R     47  29.8%  -0.31R 
+  engulfing                   close      1760  32.4%  -0.14R    602  31.9%  -0.15R    295  30.5%  -0.20R 
+  engulfing                   limit50    1254  31.7%  -0.19R*   444  30.6%  -0.22R    217  33.2%  -0.16R 
+  harami                      close       199  34.7%  -0.10R     37  37.8%  -0.01R     26  42.3%  +0.13R 
+  harami                      limit50     118  32.2%  -0.19R     25  28.0%  -0.31R     16  31.2%  -0.20R 
+  inside_bar_breakout         breakout   1887  31.6%  -0.14R*   613  32.3%  -0.12R    283  32.9%  -0.10R 
+  inside_bar_false_breakout   close      1354  33.1%  -0.15R    486  33.7%  -0.14R    240  27.1%  -0.35R*
+  inside_bar_false_breakout   limit50     569  35.0%  -0.10R    197  32.0%  -0.20R    104  27.9%  -0.33R 
+  morning_evening_star        close        79  31.6%  -0.12R     23  52.2%  +0.49R     13  53.8%  +0.54R 
+  morning_evening_star        limit50      61  34.4%  -0.06R     18  55.6%  +0.56R     10  60.0%  +0.69R 
+  pin_bar                     close       917  33.0%  -0.15R    311  33.8%  -0.13R    141  33.3%  -0.16R 
+  pin_bar                     limit50     760  37.2%  -0.05R    264  36.4%  -0.09R    117  34.2%  -0.17R 
+  tweezer                     close       952  33.8%  -0.13R    347  36.0%  -0.07R    175  38.9%  +0.00R 
+  tweezer                     limit50     656  33.7%  -0.15R    237  35.0%  -0.12R    119  35.3%  -0.12R 
+
+=== 1d buy | random: 3238 trades, win rate 32.6%, avg -0.08R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close       360  31.1%  -0.13R    102  22.5%  -0.38R*    44  25.0%  -0.30R 
+  doji                        limit50     184  41.3%  +0.18R*    48  33.3%  -0.05R     22  40.9%  +0.17R 
+  dragonfly_gravestone        close        76  34.2%  -0.02R     13  30.8%  -0.11R      5  40.0%  +0.16R 
+  dragonfly_gravestone        limit50      61  45.9%  +0.32R*    11  54.5%  +0.59R      5  40.0%  +0.15R 
+  engulfing                   close       253  34.0%  -0.02R     61  32.8%  -0.05R     29  41.4%  +0.21R 
+  engulfing                   limit50     176  27.8%  -0.22R     41  24.4%  -0.31R     18  33.3%  -0.05R 
+  harami                      close        35  17.1%  -0.53R     10  20.0%  -0.44R      4   0.0%  -1.05R 
+  harami                      limit50      25  16.0%  -0.57R      8  12.5%  -0.67R      4   0.0%  -1.05R 
+  inside_bar_breakout         breakout    315  38.1%  +0.11R*    79  38.0%  +0.11R     45  57.8%  +0.70R*
+  inside_bar_false_breakout   close       194  35.6%  +0.02R     53  37.7%  +0.08R     26  50.0%  +0.45R 
+  inside_bar_false_breakout   limit50      89  34.8%  -0.01R     23  47.8%  +0.38R     10  70.0%  +1.05R*
+  morning_evening_star        close         6   0.0%  -1.02R      2   0.0%  -1.01R      1   0.0%  -1.01R 
+  morning_evening_star        limit50       4   0.0%  -1.03R      2   0.0%  -1.02R      1   0.0%  -1.02R 
+  pin_bar                     close       181  38.1%  +0.09R     40  47.5%  +0.38R*    20  50.0%  +0.46R 
+  pin_bar                     limit50     144  37.5%  +0.06R     31  54.8%  +0.59R*    18  50.0%  +0.45R 
+  tweezer                     close       116  35.3%  +0.01R     25  36.0%  +0.04R     10  40.0%  +0.15R 
+  tweezer                     limit50      80  35.0%  -0.01R     20  35.0%  -0.00R      6  33.3%  -0.06R 
+
+=== 1d sell | random: 3233 trades, win rate 34.4%, avg -0.03R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close       360  33.6%  -0.05R    125  37.6%  +0.07R     48  33.3%  -0.07R 
+  doji                        limit50     134  38.8%  +0.10R     45  40.0%  +0.13R     20  35.0%  -0.03R 
+  dragonfly_gravestone        close        49  38.8%  +0.11R     22  45.5%  +0.31R     11  18.2%  -0.51R 
+  dragonfly_gravestone        limit50      35  37.1%  +0.04R     15  33.3%  -0.08R      9  22.2%  -0.42R 
+  engulfing                   close       261  34.5%  -0.01R    108  35.2%  +0.01R     45  35.6%  +0.02R 
+  engulfing                   limit50     190  32.6%  -0.07R     80  37.5%  +0.07R     34  44.1%  +0.26R 
+  harami                      close        47  29.8%  -0.16R     11  45.5%  +0.31R      6  66.7%  +0.94R 
+  harami                      limit50      31  35.5%  +0.01R      6  33.3%  -0.05R      3  66.7%  +0.96R 
+  inside_bar_breakout         breakout    329  35.9%  +0.05R    113  38.9%  +0.14R     41  34.1%  -0.01R 
+  inside_bar_false_breakout   close       219  35.6%  +0.01R     84  36.9%  +0.05R     42  33.3%  -0.06R 
+  inside_bar_false_breakout   limit50      78  30.8%  -0.13R     35  31.4%  -0.11R     19  21.1%  -0.43R 
+  morning_evening_star        close        12  33.3%  -0.03R      3  33.3%  -0.03R      1   0.0%  -1.04R 
+  morning_evening_star        limit50       6   0.0%  -1.04R      2   0.0%  -1.05R      1   0.0%  -1.05R 
+  pin_bar                     close       124  31.5%  -0.11R     47  36.2%  +0.03R     20  25.0%  -0.32R 
+  pin_bar                     limit50      94  26.6%  -0.27R     34  26.5%  -0.28R     15  20.0%  -0.48R 
+  tweezer                     close       156  35.3%  +0.01R     60  35.0%  -0.01R     26  38.5%  +0.10R 
+  tweezer                     limit50     103  35.0%  -0.01R     35  28.6%  -0.20R     14  42.9%  +0.22R 
+
+  cells: trades, win rate, average result in R after fees (+1R = gained what was risked).  * = win rate differs from random with |z| > 2
+
+Saved data/ltcusdt_book_setups_2017_2026.csv, results/ltcusdt_book_summary_2017_2026.csv, results/ltcusdt_book_by_year_2017_2026.csv
+Chart saved -> F:\ml project\results\ltcusdt_book_patterns_2017_2026.png
+### ichimoku LTCUSDT
+LTCUSDT: loaded 1h candles 2017-12-13 03:00:00+00:00 -> 2026-12-09 11:00:00+00:00  |  Ichimoku 9/26/52
+1h: 16240 trades | kijun on wrong side 2006 | still open at data end 33
+4h: 3964 trades | kijun on wrong side 504 | still open at data end 8
+1d: 668 trades | kijun on wrong side 78 | still open at data end 0
+
+=== 1h buy | random: 77562 trades, win rate 31.5%, avg -0.38R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce     4159  32.3%  -0.36R   2352  32.4%  -0.35R        0.66%
+  kumo_breakout    1722  32.1%  -0.24R    652  31.0%  -0.24R        1.33%
+  kumo_twist        913  34.5%  -0.14R    472  37.5%  -0.01R*       1.60%
+  tk_cross         1683  33.4%  -0.22R    521  33.0%  -0.20R        1.17%
+
+=== 1h sell | random: 77159 trades, win rate 33.5%, avg -0.32R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce     3722  31.9%  -0.37R*  2161  33.5%  -0.30R        0.68%
+  kumo_breakout    1556  33.9%  -0.19R    608  36.2%  -0.08R        1.31%
+  kumo_twist        900  37.6%  -0.06R*   476  36.6%  -0.03R        1.51%
+  tk_cross         1585  35.4%  -0.17R    479  37.2%  -0.07R        1.13%
+
+=== 4h buy | random: 19541 trades, win rate 31.7%, avg -0.20R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce      958  37.3%  -0.04R*   581  39.2%  +0.04R*       1.43%
+  kumo_breakout     378  38.9%  +0.06R*   139  38.8%  +0.07R        2.67%
+  kumo_twist        223  38.6%  +0.06R*   101  42.6%  +0.21R*       3.03%
+  tk_cross          406  39.2%  +0.07R*   112  38.4%  +0.07R        2.25%
+
+=== 4h sell | random: 19504 trades, win rate 34.5%, avg -0.12R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce      973  30.3%  -0.25R*   542  30.6%  -0.24R        1.37%
+  kumo_breakout     402  31.1%  -0.16R    169  26.6%  -0.28R*       3.16%
+  kumo_twist        219  38.8%  +0.08R    104  33.7%  -0.06R        3.43%
+  tk_cross          405  35.8%  -0.03R    123  34.1%  -0.07R        2.41%
+
+=== 1d buy | random: 3238 trades, win rate 32.6%, avg -0.08R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce      186  38.7%  +0.11R    121  36.4%  +0.04R        4.30%
+  kumo_breakout      53  45.3%  +0.32R     19  36.8%  +0.08R        7.21%
+  kumo_twist         42  31.0%  -0.11R     16  62.5%  +0.84R*       8.72%
+  tk_cross           65  38.5%  +0.11R     16  62.5%  +0.84R*       5.84%
+
+=== 1d sell | random: 3233 trades, win rate 34.4%, avg -0.03R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce      144  27.1%  -0.25R     79  26.6%  -0.26R        3.41%
+  kumo_breakout      71  32.4%  -0.06R     25  32.0%  -0.07R        7.14%
+  kumo_twist         39  35.9%  +0.05R     24  41.7%  +0.23R        8.36%
+  tk_cross           68  33.8%  -0.02R     23  21.7%  -0.37R        7.20%
+
+  cells: trades, win rate, average result in R after fees.  * = |z| > 2 vs random win rate
+
+Saved data/ltcusdt_ichimoku_setups_2017_2026.csv, results/ltcusdt_ichimoku_summary_2017_2026.csv, results/ltcusdt_ichimoku_by_year_2017_2026.csv
+Chart saved -> F:\ml project\results\ltcusdt_ichimoku_2017_2026.png
+### pattern ADAUSDT
+ADAUSDT: loaded 1h candles 2018-04-17 04:00:00+00:00 -> 2026-12-09 11:00:00+00:00
+1h: 75800 candles | 103875 trades | no fill 19668 | still open at data end 13 | zero risk 63 | random baseline 148511
+4h: 18950 candles | 27390 trades | no fill 5404 | still open at data end 17 | zero risk 3 | random baseline 37540
+1d: 3159 candles | 4091 trades | no fill 895 | still open at data end 12 | zero risk 0 | random baseline 6220
+
+=== 1h buy | random: 74424 trades, win rate 31.5%, avg -0.34R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close      7945  31.5%  -0.37R   2333  31.7%  -0.34R    931  28.9%  -0.43R 
+  doji                        limit50    3536  29.6%  -0.44R*  1028  30.4%  -0.39R    434  26.5%  -0.51R*
+  dragonfly_gravestone        close      1673  30.9%  -0.33R    471  30.6%  -0.33R    218  28.0%  -0.41R 
+  dragonfly_gravestone        limit50    1323  31.0%  -0.40R    395  31.1%  -0.37R    185  28.1%  -0.47R 
+  engulfing                   close      6301  31.2%  -0.25R   1981  32.3%  -0.21R    872  31.3%  -0.24R 
+  engulfing                   limit50    4363  30.8%  -0.34R   1387  31.0%  -0.32R    612  30.1%  -0.35R 
+  harami                      close       725  32.1%  -0.28R    165  32.7%  -0.27R     92  38.0%  -0.11R 
+  harami                      limit50     427  34.2%  -0.26R    101  28.7%  -0.41R     58  31.0%  -0.35R 
+  inside_bar_breakout         breakout   6086  29.3%  -0.28R*  1924  29.4%  -0.26R*   804  26.7%  -0.35R*
+  inside_bar_false_breakout   close      4050  31.1%  -0.33R   1239  31.4%  -0.30R    571  29.9%  -0.35R 
+  inside_bar_false_breakout   limit50    1667  29.5%  -0.39R    518  27.6%  -0.43R    238  26.5%  -0.47R 
+  morning_evening_star        close       235  31.1%  -0.19R     55  27.3%  -0.30R     29  24.1%  -0.38R 
+  morning_evening_star        limit50     165  30.9%  -0.25R     42  23.8%  -0.45R     23  17.4%  -0.62R 
+  pin_bar                     close      4503  30.2%  -0.35R   1225  32.1%  -0.28R    572  30.2%  -0.34R 
+  pin_bar                     limit50    3594  30.1%  -0.43R   1007  31.1%  -0.37R    477  29.6%  -0.42R 
+  tweezer                     close      3343  32.1%  -0.30R   1050  33.2%  -0.25R    469  30.9%  -0.32R 
+  tweezer                     limit50    2211  31.5%  -0.36R    689  30.3%  -0.38R    315  26.7%  -0.51R 
+
+=== 1h sell | random: 74087 trades, win rate 34.3%, avg -0.26R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close      7943  34.4%  -0.28R   2872  34.3%  -0.30R   1186  32.7%  -0.36R 
+  doji                        limit50    3295  32.6%  -0.35R*  1146  31.7%  -0.39R    546  30.0%  -0.45R*
+  dragonfly_gravestone        close      1473  33.1%  -0.27R    515  33.8%  -0.25R    246  34.6%  -0.24R 
+  dragonfly_gravestone        limit50    1177  34.7%  -0.29R    414  35.7%  -0.26R    196  34.2%  -0.32R 
+  engulfing                   close      6479  36.7%  -0.10R*  2401  37.9%  -0.07R*  1218  38.3%  -0.06R*
+  engulfing                   limit50    4509  36.2%  -0.19R*  1681  36.5%  -0.19R    841  37.3%  -0.18R 
+  harami                      close       661  30.1%  -0.36R*   150  30.0%  -0.39R     90  26.7%  -0.50R 
+  harami                      limit50     406  33.0%  -0.30R     99  37.4%  -0.20R     57  29.8%  -0.43R 
+  inside_bar_breakout         breakout   6352  32.4%  -0.18R*  2238  31.5%  -0.22R*   999  32.8%  -0.18R 
+  inside_bar_false_breakout   close      4008  36.4%  -0.17R*  1439  36.3%  -0.18R    693  35.6%  -0.21R 
+  inside_bar_false_breakout   limit50    1612  34.3%  -0.25R    562  31.7%  -0.34R    280  33.6%  -0.29R 
+  morning_evening_star        close       258  35.3%  -0.07R     63  34.9%  -0.10R     37  32.4%  -0.17R 
+  morning_evening_star        limit50     185  34.6%  -0.14R     47  23.4%  -0.52R     29  20.7%  -0.59R 
+  pin_bar                     close      3993  34.3%  -0.23R   1404  32.8%  -0.29R    709  32.4%  -0.32R 
+  pin_bar                     limit50    3207  33.9%  -0.31R   1145  32.8%  -0.36R    581  32.0%  -0.40R 
+  tweezer                     close      3766  35.1%  -0.21R   1381  34.2%  -0.25R    700  34.9%  -0.24R 
+  tweezer                     limit50    2404  33.7%  -0.29R    898  32.3%  -0.35R    462  33.5%  -0.32R 
+
+=== 4h buy | random: 18797 trades, win rate 31.5%, avg -0.19R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close      2136  29.7%  -0.26R    612  30.1%  -0.23R    258  31.0%  -0.20R 
+  doji                        limit50     960  31.0%  -0.22R    269  33.8%  -0.12R    120  31.7%  -0.19R 
+  dragonfly_gravestone        close       409  31.3%  -0.18R     94  34.0%  -0.09R     47  38.3%  +0.03R 
+  dragonfly_gravestone        limit50     329  33.4%  -0.15R     79  36.7%  -0.04R     38  36.8%  -0.04R 
+  engulfing                   close      1516  29.8%  -0.20R    466  32.4%  -0.11R    215  32.6%  -0.11R 
+  engulfing                   limit50    1047  28.7%  -0.26R    329  28.9%  -0.24R    146  29.5%  -0.23R 
+  harami                      close       185  31.4%  -0.17R     37  37.8%  +0.02R     16  31.2%  -0.19R 
+  harami                      limit50     125  32.8%  -0.15R     29  37.9%  +0.00R     13  23.1%  -0.44R 
+  inside_bar_breakout         breakout   1748  32.6%  -0.10R    532  36.8%  +0.04R*   253  37.5%  +0.06R*
+  inside_bar_false_breakout   close      1209  29.4%  -0.24R    334  29.0%  -0.24R    174  26.4%  -0.33R 
+  inside_bar_false_breakout   limit50     536  30.8%  -0.21R    155  24.5%  -0.38R     83  19.3%  -0.54R*
+  morning_evening_star        close        62  30.6%  -0.13R     12  25.0%  -0.30R      6  16.7%  -0.55R 
+  morning_evening_star        limit50      43  32.6%  -0.10R     10  20.0%  -0.47R      5  20.0%  -0.48R 
+  pin_bar                     close      1098  29.6%  -0.23R    271  32.5%  -0.13R    135  34.8%  -0.07R 
+  pin_bar                     limit50     901  31.4%  -0.21R    226  32.3%  -0.17R    112  32.1%  -0.18R 
+  tweezer                     close       851  32.1%  -0.16R    232  32.8%  -0.13R    123  34.1%  -0.09R 
+  tweezer                     limit50     571  29.9%  -0.25R    160  35.6%  -0.07R     85  36.5%  -0.04R 
+
+=== 4h sell | random: 18743 trades, win rate 36.7%, avg -0.04R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close      2134  38.2%  -0.00R    814  39.4%  +0.02R    335  38.5%  -0.01R 
+  doji                        limit50     927  38.6%  +0.00R    334  40.4%  +0.04R    150  42.0%  +0.08R 
+  dragonfly_gravestone        close       373  37.0%  -0.02R    127  35.4%  -0.08R     59  32.2%  -0.18R 
+  dragonfly_gravestone        limit50     296  40.2%  +0.05R     98  35.7%  -0.11R     43  34.9%  -0.14R 
+  engulfing                   close      1685  37.3%  +0.02R    701  37.7%  +0.03R    334  39.2%  +0.07R 
+  engulfing                   limit50    1145  36.2%  -0.04R    478  35.1%  -0.08R    225  36.4%  -0.05R 
+  harami                      close       151  29.1%  -0.25R     49  40.8%  +0.09R     29  37.9%  +0.01R 
+  harami                      limit50      86  23.3%  -0.44R*    25  28.0%  -0.31R     15  26.7%  -0.35R 
+  inside_bar_breakout         breakout   1831  37.6%  +0.05R    719  37.8%  +0.06R    345  38.6%  +0.07R 
+  inside_bar_false_breakout   close      1249  41.4%  +0.11R*   495  41.8%  +0.12R*   224  40.2%  +0.07R 
+  inside_bar_false_breakout   limit50     525  41.3%  +0.10R*   210  46.2%  +0.24R*   104  49.0%  +0.33R*
+  morning_evening_star        close        68  32.4%  -0.09R     21  42.9%  +0.22R     10  30.0%  -0.15R 
+  morning_evening_star        limit50      41  26.8%  -0.27R     14  28.6%  -0.22R      8  37.5%  +0.05R 
+  pin_bar                     close       915  36.0%  -0.05R    329  37.1%  -0.02R    145  37.2%  -0.02R 
+  pin_bar                     limit50     732  35.5%  -0.09R    265  37.7%  -0.03R    113  41.6%  +0.07R 
+  tweezer                     close       911  37.2%  -0.01R    376  37.8%  +0.00R    181  38.7%  +0.03R 
+  tweezer                     limit50     595  35.6%  -0.08R    255  37.6%  -0.02R    125  40.8%  +0.07R 
+
+=== 1d buy | random: 3114 trades, win rate 30.9%, avg -0.12R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close       298  28.2%  -0.21R     75  30.7%  -0.12R     24  37.5%  +0.08R 
+  doji                        limit50     144  24.3%  -0.33R     41  22.0%  -0.38R     12  33.3%  -0.03R 
+  dragonfly_gravestone        close        62  22.6%  -0.37R     19  15.8%  -0.56R      6  33.3%  -0.04R 
+  dragonfly_gravestone        limit50      53  17.0%  -0.55R*    15   6.7%  -0.84R*     4  25.0%  -0.28R 
+  engulfing                   close       241  36.5%  +0.06R     53  37.7%  +0.11R     24  41.7%  +0.22R 
+  engulfing                   limit50     165  32.7%  -0.06R     35  25.7%  -0.27R     17  29.4%  -0.16R 
+  harami                      close        26  15.4%  -0.58R      5  20.0%  -0.44R      3  33.3%  -0.04R 
+  harami                      limit50      21  23.8%  -0.33R      4  50.0%  +0.46R      2  50.0%  +0.45R 
+  inside_bar_breakout         breakout    257  40.1%  +0.17R*    68  51.5%  +0.52R*    32  40.6%  +0.19R 
+  inside_bar_false_breakout   close       200  30.5%  -0.13R     60  33.3%  -0.04R     30  30.0%  -0.14R 
+  inside_bar_false_breakout   limit50      80  21.2%  -0.41R     25  20.0%  -0.44R     17  17.6%  -0.51R 
+  morning_evening_star        close         2   0.0%  -1.01R                      -                     -
+  morning_evening_star        limit50       1   0.0%  -1.01R                      -                     -
+  pin_bar                     close       154  26.6%  -0.24R     42  26.2%  -0.25R     15  33.3%  -0.04R 
+  pin_bar                     limit50     124  24.2%  -0.33R     30  23.3%  -0.34R     12  33.3%  -0.04R 
+  tweezer                     close       123  35.0%  +0.00R     31  35.5%  +0.03R     19  31.6%  -0.09R 
+  tweezer                     limit50      75  28.0%  -0.22R     19  26.3%  -0.26R     13  23.1%  -0.36R 
+
+=== 1d sell | random: 3106 trades, win rate 38.1%, avg +0.09R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close       299  41.8%  +0.20R    118  40.7%  +0.16R     42  40.5%  +0.15R 
+  doji                        limit50     116  43.1%  +0.23R     45  42.2%  +0.20R     18  38.9%  +0.09R 
+  dragonfly_gravestone        close        45  31.1%  -0.12R     21  28.6%  -0.20R      7  14.3%  -0.64R 
+  dragonfly_gravestone        limit50      37  37.8%  +0.07R     16  18.8%  -0.51R      5   0.0%  -1.09R 
+  engulfing                   close       280  38.9%  +0.13R    116  37.1%  +0.07R     40  42.5%  +0.24R 
+  engulfing                   limit50     187  36.9%  +0.06R     78  37.2%  +0.07R     23  43.5%  +0.25R 
+  harami                      close        28  32.1%  -0.09R      6  16.7%  -0.55R      1   0.0%  -1.05R 
+  harami                      limit50      19  26.3%  -0.27R      5  20.0%  -0.45R      1   0.0%  -1.05R 
+  inside_bar_breakout         breakout    329  44.4%  +0.30R*   114  43.9%  +0.28R     47  51.1%  +0.50R 
+  inside_bar_false_breakout   close       185  43.8%  +0.27R     74  41.9%  +0.21R     34  44.1%  +0.27R 
+  inside_bar_false_breakout   limit50      76  36.8%  +0.05R     31  29.0%  -0.18R     11  36.4%  +0.04R 
+  morning_evening_star        close        11  63.6%  +0.88R      1 100.0%  +1.98R                      -
+  morning_evening_star        limit50       7  57.1%  +0.68R      1 100.0%  +1.98R                      -
+  pin_bar                     close       114  39.5%  +0.14R     39  33.3%  -0.06R     12  33.3%  -0.06R 
+  pin_bar                     limit50      88  43.2%  +0.24R     31  32.3%  -0.10R      8  37.5%  +0.05R 
+  tweezer                     close       149  33.6%  -0.04R     58  29.3%  -0.17R     21  38.1%  +0.09R 
+  tweezer                     limit50      95  29.5%  -0.17R     42  28.6%  -0.20R     17  35.3%  -0.00R 
+
+  cells: trades, win rate, average result in R after fees (+1R = gained what was risked).  * = win rate differs from random with |z| > 2
+
+Saved data/adausdt_book_setups_2018_2026.csv, results/adausdt_book_summary_2018_2026.csv, results/adausdt_book_by_year_2018_2026.csv
+Chart saved -> F:\ml project\results\adausdt_book_patterns_2018_2026.png
+### ichimoku ADAUSDT
+ADAUSDT: loaded 1h candles 2018-04-17 04:00:00+00:00 -> 2026-12-09 11:00:00+00:00  |  Ichimoku 9/26/52
+1h: 15517 trades | kijun on wrong side 1897 | still open at data end 38
+4h: 3774 trades | kijun on wrong side 457 | still open at data end 1
+1d: 537 trades | kijun on wrong side 64 | still open at data end 0
+
+=== 1h buy | random: 74424 trades, win rate 31.5%, avg -0.34R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce     3664  32.2%  -0.33R   2072  32.5%  -0.31R        0.72%
+  kumo_breakout    1542  33.9%  -0.16R*   600  33.7%  -0.15R        1.58%
+  kumo_twist        858  34.4%  -0.13R    451  35.0%  -0.07R        1.79%
+  tk_cross         1538  34.2%  -0.18R*   448  35.9%  -0.08R*       1.30%
+
+=== 1h sell | random: 74087 trades, win rate 34.3%, avg -0.26R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce     3940  34.0%  -0.29R   2246  33.3%  -0.30R        0.70%
+  kumo_breakout    1550  37.9%  -0.05R*   604  35.1%  -0.10R        1.47%
+  kumo_twist        866  37.2%  -0.05R    453  41.7%  +0.13R*       1.72%
+  tk_cross         1559  35.7%  -0.14R    499  41.7%  +0.07R*       1.18%
+
+=== 4h buy | random: 18797 trades, win rate 31.5%, avg -0.19R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce      869  32.6%  -0.15R    509  32.6%  -0.14R        1.66%
+  kumo_breakout     349  39.5%  +0.09R*   138  41.3%  +0.16R*       2.85%
+  kumo_twist        204  38.2%  +0.07R*   101  41.6%  +0.19R*       3.70%
+  tk_cross          368  33.7%  -0.09R     96  31.2%  -0.14R        2.40%
+
+=== 4h sell | random: 18743 trades, win rate 36.7%, avg -0.04R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce     1010  37.4%  -0.02R    579  37.3%  -0.02R        1.48%
+  kumo_breakout     378  37.8%  +0.05R    155  41.3%  +0.17R        3.37%
+  kumo_twist        215  40.9%  +0.15R    114  45.6%  +0.31R        3.60%
+  tk_cross          381  41.7%  +0.16R*   131  40.5%  +0.12R        2.57%
+
+=== 1d buy | random: 3114 trades, win rate 30.9%, avg -0.12R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce      106  34.0%  -0.02R     65  33.8%  -0.02R        5.07%
+  kumo_breakout      40  30.0%  -0.13R     17  23.5%  -0.32R        7.85%
+  kumo_twist         28  42.9%  +0.26R     11  54.5%  +0.62R        9.72%
+  tk_cross           56  41.1%  +0.19R     16  37.5%  +0.09R        6.69%
+
+=== 1d sell | random: 3106 trades, win rate 38.1%, avg +0.09R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce      146  37.7%  +0.07R     79  32.9%  -0.07R        3.63%
+  kumo_breakout      65  33.8%  -0.02R     26  34.6%  +0.01R       10.06%
+  kumo_twist         33  42.4%  +0.25R     21  33.3%  -0.02R       11.84%
+  tk_cross           63  41.3%  +0.21R     25  40.0%  +0.17R        8.28%
+
+  cells: trades, win rate, average result in R after fees.  * = |z| > 2 vs random win rate
+
+Saved data/adausdt_ichimoku_setups_2018_2026.csv, results/adausdt_ichimoku_summary_2018_2026.csv, results/adausdt_ichimoku_by_year_2018_2026.csv
+Chart saved -> F:\ml project\results\adausdt_ichimoku_2018_2026.png
+### pattern XRPUSDT
+XRPUSDT: loaded 1h candles 2018-05-04 08:00:00+00:00 -> 2026-12-09 11:00:00+00:00
+1h: 75388 candles | 107804 trades | no fill 21786 | still open at data end 11 | zero risk 32 | random baseline 148612
+4h: 18847 candles | 28815 trades | no fill 5849 | still open at data end 19 | zero risk 0 | random baseline 37423
+1d: 3142 candles | 4650 trades | no fill 1043 | still open at data end 9 | zero risk 0 | random baseline 6193
+
+=== 1h buy | random: 74530 trades, win rate 31.4%, avg -0.41R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close      8186  30.5%  -0.47R   2318  30.8%  -0.43R   1059  30.1%  -0.45R 
+  doji                        limit50    3763  29.2%  -0.52R*  1046  29.2%  -0.49R    519  27.9%  -0.54R 
+  dragonfly_gravestone        close      1882  30.3%  -0.39R    496  33.1%  -0.29R    245  32.2%  -0.32R 
+  dragonfly_gravestone        limit50    1434  29.6%  -0.50R    387  30.0%  -0.46R    186  28.5%  -0.52R 
+  engulfing                   close      6516  30.8%  -0.32R   2002  32.6%  -0.25R   1026  31.0%  -0.31R 
+  engulfing                   limit50    4607  30.6%  -0.41R   1451  30.7%  -0.39R    746  29.0%  -0.45R 
+  harami                      close       778  32.4%  -0.30R    162  27.8%  -0.43R     91  27.5%  -0.44R 
+  harami                      limit50     492  31.9%  -0.37R    104  28.8%  -0.44R     60  30.0%  -0.40R 
+  inside_bar_breakout         breakout   6765  30.1%  -0.29R*  2147  32.4%  -0.20R   1010  30.6%  -0.26R 
+  inside_bar_false_breakout   close      4561  31.8%  -0.37R   1378  31.8%  -0.34R    709  29.2%  -0.43R 
+  inside_bar_false_breakout   limit50    2007  29.6%  -0.45R    598  30.8%  -0.39R    315  28.3%  -0.48R 
+  morning_evening_star        close       264  30.7%  -0.23R     58  41.4%  +0.12R     34  47.1%  +0.31R 
+  morning_evening_star        limit50     189  32.3%  -0.24R     45  35.6%  -0.12R     27  48.1%  +0.32R 
+  pin_bar                     close      4816  30.6%  -0.38R   1327  32.7%  -0.31R    670  32.1%  -0.34R 
+  pin_bar                     limit50    3770  30.7%  -0.47R   1081  31.8%  -0.41R    542  31.7%  -0.43R 
+  tweezer                     close      3259  32.2%  -0.37R    965  34.7%  -0.27R*   506  36.6%  -0.21R*
+  tweezer                     limit50    2177  30.4%  -0.49R    644  29.8%  -0.47R    336  31.0%  -0.44R 
+
+=== 1h sell | random: 74082 trades, win rate 34.6%, avg -0.32R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close      8180  34.9%  -0.34R   3039  34.6%  -0.36R   1411  33.5%  -0.42R 
+  doji                        limit50    3225  33.2%  -0.41R   1165  31.8%  -0.46R    587  31.0%  -0.50R 
+  dragonfly_gravestone        close      1399  34.1%  -0.29R    524  32.8%  -0.35R    257  30.7%  -0.44R 
+  dragonfly_gravestone        limit50    1093  32.5%  -0.43R    424  29.5%  -0.53R*   214  31.3%  -0.49R 
+  engulfing                   close      6421  35.8%  -0.18R*  2351  34.0%  -0.24R   1230  34.1%  -0.24R 
+  engulfing                   limit50    4414  35.0%  -0.28R   1662  33.3%  -0.34R    870  33.2%  -0.36R 
+  harami                      close       634  31.2%  -0.35R    134  32.8%  -0.35R     84  32.1%  -0.38R 
+  harami                      limit50     398  31.2%  -0.40R     80  28.7%  -0.53R     48  33.3%  -0.41R 
+  inside_bar_breakout         breakout   6837  31.8%  -0.24R*  2294  31.2%  -0.26R*  1110  30.7%  -0.29R*
+  inside_bar_false_breakout   close      4653  34.7%  -0.28R   1594  35.4%  -0.26R    822  33.7%  -0.32R 
+  inside_bar_false_breakout   limit50    1833  33.6%  -0.33R    588  35.5%  -0.27R    323  34.1%  -0.32R 
+  morning_evening_star        close       200  34.0%  -0.13R     62  35.5%  -0.09R     30  36.7%  -0.05R 
+  morning_evening_star        limit50     159  34.0%  -0.19R     50  36.0%  -0.13R     24  29.2%  -0.32R 
+  pin_bar                     close      3756  35.0%  -0.27R   1328  33.7%  -0.33R    666  33.0%  -0.36R 
+  pin_bar                     limit50    2983  33.3%  -0.40R   1078  31.8%  -0.46R    544  33.1%  -0.44R 
+  tweezer                     close      3738  34.9%  -0.28R   1366  33.7%  -0.31R    719  33.2%  -0.34R 
+  tweezer                     limit50    2415  33.2%  -0.39R    896  33.0%  -0.39R    474  30.4%  -0.49R 
+
+=== 4h buy | random: 18735 trades, win rate 31.5%, avg -0.22R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close      2254  32.3%  -0.21R    575  35.8%  -0.08R*   268  39.6%  +0.03R*
+  doji                        limit50    1066  33.6%  -0.17R    269  39.0%  +0.01R*   132  42.4%  +0.11R*
+  dragonfly_gravestone        close       477  34.0%  -0.12R    115  41.7%  +0.13R*    58  48.3%  +0.33R*
+  dragonfly_gravestone        limit50     368  35.6%  -0.11R     88  42.0%  +0.11R*    46  54.3%  +0.48R*
+  engulfing                   close      1620  33.6%  -0.11R    437  38.0%  +0.04R*   219  41.1%  +0.12R*
+  engulfing                   limit50    1154  34.8%  -0.10R*   324  36.7%  -0.03R*   168  38.1%  +0.01R 
+  harami                      close       180  33.3%  -0.13R     42  33.3%  -0.10R     26  34.6%  -0.06R 
+  harami                      limit50     115  34.8%  -0.09R     30  36.7%  -0.02R     20  45.0%  +0.23R 
+  inside_bar_breakout         breakout   1925  30.9%  -0.17R    564  36.2%  +0.00R*   292  34.2%  -0.06R 
+  inside_bar_false_breakout   close      1333  30.7%  -0.23R    346  31.8%  -0.18R    173  36.4%  -0.05R 
+  inside_bar_false_breakout   limit50     585  32.5%  -0.18R    141  32.6%  -0.17R     72  37.5%  -0.05R 
+  morning_evening_star        close        57  38.6%  +0.09R     13  15.4%  -0.59R      9  22.2%  -0.38R 
+  morning_evening_star        limit50      39  46.2%  +0.28R      7  14.3%  -0.63R      6  16.7%  -0.56R 
+  pin_bar                     close      1192  30.7%  -0.22R    297  35.7%  -0.06R    146  35.6%  -0.06R 
+  pin_bar                     limit50     962  32.3%  -0.21R    241  36.1%  -0.08R    122  39.3%  +0.02R 
+  tweezer                     close       815  29.7%  -0.27R    183  32.8%  -0.15R    112  35.7%  -0.08R 
+  tweezer                     limit50     573  29.5%  -0.30R    127  30.7%  -0.24R     73  32.9%  -0.19R 
+
+=== 4h sell | random: 18688 trades, win rate 35.9%, avg -0.09R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close      2255  35.5%  -0.11R    861  36.2%  -0.10R    405  36.8%  -0.10R 
+  doji                        limit50     915  34.0%  -0.16R    346  32.7%  -0.22R    172  34.3%  -0.18R 
+  dragonfly_gravestone        close       323  38.1%  -0.01R    120  33.3%  -0.16R     60  33.3%  -0.18R 
+  dragonfly_gravestone        limit50     254  33.1%  -0.19R    100  29.0%  -0.32R     50  26.0%  -0.43R 
+  engulfing                   close      1662  38.0%  +0.02R    648  38.4%  +0.03R    336  39.6%  +0.06R 
+  engulfing                   limit50    1139  37.5%  -0.03R    443  36.8%  -0.06R    233  38.2%  -0.02R 
+  harami                      close       171  36.8%  -0.03R     39  33.3%  -0.14R     21  23.8%  -0.41R 
+  harami                      limit50      98  36.7%  -0.04R     28  32.1%  -0.20R     17  35.3%  -0.09R 
+  inside_bar_breakout         breakout   1959  36.6%  +0.00R    739  35.7%  -0.03R    392  32.1%  -0.14R 
+  inside_bar_false_breakout   close      1454  37.3%  -0.03R    536  38.8%  +0.01R    271  39.5%  +0.02R 
+  inside_bar_false_breakout   limit50     644  37.6%  -0.03R    229  38.4%  -0.01R    123  39.0%  +0.01R 
+  morning_evening_star        close        59  42.4%  +0.21R     13  46.2%  +0.32R      7  42.9%  +0.21R 
+  morning_evening_star        limit50      39  48.7%  +0.38R      8  62.5%  +0.79R      5  80.0%  +1.31R*
+  pin_bar                     close       868  38.2%  -0.00R    318  37.4%  -0.03R    162  35.8%  -0.09R 
+  pin_bar                     limit50     697  36.4%  -0.09R    272  35.7%  -0.12R    136  32.4%  -0.23R 
+  tweezer                     close       950  38.1%  -0.01R    379  38.3%  -0.01R    201  36.3%  -0.09R 
+  tweezer                     limit50     613  38.7%  -0.02R    251  34.3%  -0.16R    139  34.5%  -0.16R 
+
+=== 1d buy | random: 3097 trades, win rate 31.4%, avg -0.12R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close       359  27.0%  -0.25R     94  23.4%  -0.35R     43  18.6%  -0.49R 
+  doji                        limit50     175  29.7%  -0.17R     42  26.2%  -0.27R     22  18.2%  -0.51R 
+  dragonfly_gravestone        close        81  27.2%  -0.24R     16  18.8%  -0.48R     11  18.2%  -0.50R 
+  dragonfly_gravestone        limit50      63  27.0%  -0.26R     10  10.0%  -0.76R      5   0.0%  -1.07R 
+  engulfing                   close       247  34.0%  -0.02R     56  26.8%  -0.23R     29  20.7%  -0.42R 
+  engulfing                   limit50     179  31.8%  -0.10R     40  25.0%  -0.30R     23  30.4%  -0.14R 
+  harami                      close        31  29.0%  -0.17R      8  50.0%  +0.45R      6  50.0%  +0.45R 
+  harami                      limit50      22  18.2%  -0.51R      4   0.0%  -1.05R      3   0.0%  -1.06R 
+  inside_bar_breakout         breakout    337  34.4%  -0.00R     91  24.2%  -0.30R     55  20.0%  -0.43R 
+  inside_bar_false_breakout   close       241  30.7%  -0.14R     59  27.1%  -0.23R     39  28.2%  -0.20R 
+  inside_bar_false_breakout   limit50     102  29.4%  -0.18R     27  18.5%  -0.50R     16  18.8%  -0.49R 
+  morning_evening_star        close         6   0.0%  -1.02R      2   0.0%  -1.02R      2   0.0%  -1.02R 
+  morning_evening_star        limit50       5  20.0%  -0.43R      2   0.0%  -1.02R      2   0.0%  -1.02R 
+  pin_bar                     close       184  32.6%  -0.07R     45  24.4%  -0.31R     30  16.7%  -0.55R 
+  pin_bar                     limit50     145  32.4%  -0.09R     37  27.0%  -0.25R     23  17.4%  -0.54R 
+  tweezer                     close       122  17.2%  -0.54R*    28  14.3%  -0.62R     19   5.3%  -0.89R*
+  tweezer                     limit50      94  23.4%  -0.36R     24  20.8%  -0.43R     16  18.8%  -0.50R 
+
+=== 1d sell | random: 3096 trades, win rate 36.3%, avg +0.03R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close       359  39.6%  +0.12R    118  33.1%  -0.08R     48  43.8%  +0.24R 
+  doji                        limit50     128  36.7%  +0.04R     33  15.2%  -0.62R*    17  23.5%  -0.38R 
+  dragonfly_gravestone        close        40  42.5%  +0.23R     11  27.3%  -0.24R      6  50.0%  +0.43R 
+  dragonfly_gravestone        limit50      29  34.5%  -0.03R      7  14.3%  -0.65R      3  33.3%  -0.09R 
+  engulfing                   close       294  34.7%  -0.00R    111  37.8%  +0.09R     52  46.2%  +0.33R 
+  engulfing                   limit50     208  41.8%  +0.20R     82  39.0%  +0.11R     37  45.9%  +0.31R 
+  harami                      close        33  33.3%  -0.03R      6  33.3%  -0.04R      2  50.0%  +0.46R 
+  harami                      limit50      25  44.0%  +0.28R      4  25.0%  -0.30R      1 100.0%  +1.95R 
+  inside_bar_breakout         breakout    367  38.4%  +0.12R    125  37.6%  +0.09R     58  34.5%  -0.01R 
+  inside_bar_false_breakout   close       237  38.8%  +0.11R     86  37.2%  +0.05R     33  33.3%  -0.07R 
+  inside_bar_false_breakout   limit50      79  36.7%  +0.05R     25  44.0%  +0.25R     13  53.8%  +0.54R 
+  morning_evening_star        close        17  41.2%  +0.21R      5  40.0%  +0.17R      2  50.0%  +0.48R 
+  morning_evening_star        limit50      13  30.8%  -0.11R      5  40.0%  +0.16R      2  50.0%  +0.47R 
+  pin_bar                     close       117  37.6%  +0.08R     37  27.0%  -0.25R     16  43.8%  +0.25R 
+  pin_bar                     limit50      80  28.7%  -0.20R     25  12.0%  -0.72R*     9  11.1%  -0.75R 
+  tweezer                     close       136  33.1%  -0.06R     55  34.5%  -0.03R     20  35.0%  -0.01R 
+  tweezer                     limit50      95  34.7%  -0.02R     37  37.8%  +0.06R     15  46.7%  +0.33R 
+
+  cells: trades, win rate, average result in R after fees (+1R = gained what was risked).  * = win rate differs from random with |z| > 2
+
+Saved data/xrpusdt_book_setups_2018_2026.csv, results/xrpusdt_book_summary_2018_2026.csv, results/xrpusdt_book_by_year_2018_2026.csv
+Chart saved -> F:\ml project\results\xrpusdt_book_patterns_2018_2026.png
+### ichimoku XRPUSDT
+XRPUSDT: loaded 1h candles 2018-05-04 08:00:00+00:00 -> 2026-12-09 11:00:00+00:00  |  Ichimoku 9/26/52
+1h: 16020 trades | kijun on wrong side 2245 | still open at data end 36
+4h: 4064 trades | kijun on wrong side 541 | still open at data end 8
+1d: 665 trades | kijun on wrong side 79 | still open at data end 0
+
+=== 1h buy | random: 74530 trades, win rate 31.4%, avg -0.41R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce     3882  30.2%  -0.46R   2216  31.4%  -0.40R        0.62%
+  kumo_breakout    1604  31.7%  -0.28R    645  34.0%  -0.18R        1.20%
+  kumo_twist        903  34.2%  -0.19R    442  37.6%  -0.03R*       1.37%
+  tk_cross         1640  32.6%  -0.28R    452  34.1%  -0.19R        1.02%
+
+=== 1h sell | random: 74082 trades, win rate 34.6%, avg -0.32R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce     3893  33.6%  -0.37R   2240  33.8%  -0.34R        0.59%
+  kumo_breakout    1633  35.3%  -0.19R    637  34.7%  -0.17R        1.13%
+  kumo_twist        885  38.5%  -0.05R*   474  39.2%  +0.02R*       1.33%
+  tk_cross         1580  37.6%  -0.14R*   478  38.9%  -0.06R        0.95%
+
+=== 4h buy | random: 18735 trades, win rate 31.5%, avg -0.22R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce      945  32.2%  -0.19R    568  35.0%  -0.09R        1.41%
+  kumo_breakout     362  30.7%  -0.18R    167  26.9%  -0.28R        2.44%
+  kumo_twist        222  30.6%  -0.18R     97  32.0%  -0.11R        2.91%
+  tk_cross          400  35.0%  -0.08R    102  40.2%  +0.10R        1.91%
+
+=== 4h sell | random: 18688 trades, win rate 35.9%, avg -0.09R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce     1099  37.4%  -0.06R    635  38.0%  -0.03R        1.20%
+  kumo_breakout     391  36.8%  +0.00R    154  38.3%  +0.06R        2.68%
+  kumo_twist        238  45.0%  +0.24R*   114  44.7%  +0.26R        2.37%
+  tk_cross          407  37.3%  -0.00R    137  41.6%  +0.13R        2.11%
+
+=== 1d buy | random: 3097 trades, win rate 31.4%, avg -0.12R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce      152  27.0%  -0.24R    108  25.0%  -0.29R        4.70%
+  kumo_breakout      57  38.6%  +0.13R     27  40.7%  +0.19R        7.73%
+  kumo_twist         31  35.5%  +0.03R     16  43.8%  +0.29R        8.89%
+  tk_cross           60  38.3%  +0.11R     14  28.6%  -0.17R        5.26%
+
+=== 1d sell | random: 3096 trades, win rate 36.3%, avg +0.03R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce      172  37.2%  +0.05R     99  38.4%  +0.08R        3.18%
+  kumo_breakout      79  39.2%  +0.14R     32  46.9%  +0.37R        6.23%
+  kumo_twist         40  42.5%  +0.24R     22  31.8%  -0.07R        9.29%
+  tk_cross           74  32.4%  -0.07R     29  27.6%  -0.21R        5.61%
+
+  cells: trades, win rate, average result in R after fees.  * = |z| > 2 vs random win rate
+
+Saved data/xrpusdt_ichimoku_setups_2018_2026.csv, results/xrpusdt_ichimoku_summary_2018_2026.csv, results/xrpusdt_ichimoku_by_year_2018_2026.csv
+Chart saved -> F:\ml project\results\xrpusdt_ichimoku_2018_2026.png
+### pattern SOLUSDT
+SOLUSDT: loaded 1h candles 2020-08-11 06:00:00+00:00 -> 2026-12-09 11:00:00+00:00
+1h: 55470 candles | 75552 trades | no fill 14431 | still open at data end 2 | zero risk 16 | random baseline 109675
+4h: 13868 candles | 19553 trades | no fill 3857 | still open at data end 12 | zero risk 0 | random baseline 27603
+1d: 2312 candles | 2997 trades | no fill 600 | still open at data end 7 | zero risk 0 | random baseline 4566
+
+=== 1h buy | random: 54907 trades, win rate 32.3%, avg -0.30R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close      5759  31.7%  -0.34R   1843  33.0%  -0.28R    699  32.3%  -0.31R 
+  doji                        limit50    2600  31.0%  -0.37R    813  32.5%  -0.30R    317  29.0%  -0.41R 
+  dragonfly_gravestone        close      1172  32.1%  -0.27R    346  36.7%  -0.11R    151  37.1%  -0.11R 
+  dragonfly_gravestone        limit50     935  31.3%  -0.35R    280  35.0%  -0.22R    115  37.4%  -0.16R 
+  engulfing                   close      4675  32.4%  -0.21R   1586  33.2%  -0.18R    709  34.4%  -0.14R 
+  engulfing                   limit50    3256  31.7%  -0.31R   1117  32.0%  -0.28R    481  32.6%  -0.27R 
+  harami                      close       540  30.7%  -0.31R    120  35.8%  -0.16R     69  29.0%  -0.36R 
+  harami                      limit50     322  27.6%  -0.43R     73  32.9%  -0.25R     47  25.5%  -0.47R 
+  inside_bar_breakout         breakout   4659  30.9%  -0.22R*  1510  32.6%  -0.16R    613  34.1%  -0.12R 
+  inside_bar_false_breakout   close      2901  32.4%  -0.28R    948  33.9%  -0.22R    430  34.0%  -0.23R 
+  inside_bar_false_breakout   limit50    1234  31.1%  -0.34R    393  32.8%  -0.27R    177  32.8%  -0.28R 
+  morning_evening_star        close       201  41.3%  +0.12R*    56  37.5%  +0.02R     25  48.0%  +0.33R 
+  morning_evening_star        limit50     129  37.2%  -0.05R     37  35.1%  -0.11R     16  37.5%  -0.03R 
+  pin_bar                     close      3143  32.3%  -0.27R    940  34.9%  -0.18R    425  36.7%  -0.13R 
+  pin_bar                     limit50    2485  31.4%  -0.37R    746  31.8%  -0.33R    323  34.1%  -0.27R 
+  tweezer                     close      2450  33.8%  -0.23R    808  33.3%  -0.22R    349  30.7%  -0.30R 
+  tweezer                     limit50    1574  31.4%  -0.35R    541  30.7%  -0.35R    230  26.1%  -0.49R*
+
+=== 1h sell | random: 54768 trades, win rate 33.8%, avg -0.26R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close      5759  33.7%  -0.28R   1978  34.0%  -0.28R    764  32.6%  -0.34R 
+  doji                        limit50    2412  33.6%  -0.30R    810  30.9%  -0.38R    347  31.4%  -0.38R 
+  dragonfly_gravestone        close      1042  32.9%  -0.26R    346  34.1%  -0.22R    163  33.7%  -0.25R 
+  dragonfly_gravestone        limit50     836  33.4%  -0.30R    281  31.0%  -0.38R    134  33.6%  -0.32R 
+  engulfing                   close      4814  34.8%  -0.15R   1718  37.4%  -0.07R*   832  39.3%  -0.02R*
+  engulfing                   limit50    3326  34.3%  -0.23R   1196  36.4%  -0.17R    588  36.6%  -0.17R 
+  harami                      close       497  30.8%  -0.31R    109  29.4%  -0.38R     59  32.2%  -0.32R 
+  harami                      limit50     299  29.8%  -0.38R     57  29.8%  -0.42R     30  30.0%  -0.42R 
+  inside_bar_breakout         breakout   4663  33.2%  -0.16R   1593  33.6%  -0.15R    713  34.9%  -0.12R 
+  inside_bar_false_breakout   close      3019  35.5%  -0.19R   1074  34.3%  -0.24R    486  36.6%  -0.16R 
+  inside_bar_false_breakout   limit50    1240  33.7%  -0.26R    441  33.6%  -0.27R    206  36.9%  -0.18R 
+  morning_evening_star        close       189  27.0%  -0.31R     48  27.1%  -0.34R     27  37.0%  -0.04R 
+  morning_evening_star        limit50     134  26.1%  -0.39R     31  12.9%  -0.83R*    15  20.0%  -0.64R 
+  pin_bar                     close      2724  33.1%  -0.25R    887  33.0%  -0.26R    413  32.7%  -0.28R 
+  pin_bar                     limit50    2196  33.7%  -0.29R    725  31.6%  -0.36R    334  31.1%  -0.39R 
+  tweezer                     close      2664  35.9%  -0.17R*   923  36.5%  -0.15R    422  37.7%  -0.13R 
+  tweezer                     limit50    1703  34.6%  -0.25R    609  36.5%  -0.19R    265  35.8%  -0.23R 
+
+=== 4h buy | random: 13806 trades, win rate 32.3%, avg -0.16R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close      1494  29.8%  -0.25R*   472  31.8%  -0.18R    169  29.6%  -0.25R 
+  doji                        limit50     656  29.7%  -0.26R    204  31.4%  -0.20R     85  31.8%  -0.19R 
+  dragonfly_gravestone        close       297  32.3%  -0.15R     86  33.7%  -0.10R     37  43.2%  +0.18R 
+  dragonfly_gravestone        limit50     227  31.7%  -0.19R     71  33.8%  -0.13R     32  43.8%  +0.17R 
+  engulfing                   close      1201  33.3%  -0.09R    377  33.7%  -0.07R    173  36.4%  +0.01R 
+  engulfing                   limit50     842  34.6%  -0.08R    269  36.8%  -0.01R    123  41.5%  +0.14R*
+  harami                      close       125  25.6%  -0.34R     29  17.2%  -0.60R     14  14.3%  -0.70R 
+  harami                      limit50      81  34.6%  -0.09R     19  36.8%  -0.04R     10  40.0%  +0.04R 
+  inside_bar_breakout         breakout   1319  34.8%  -0.03R    472  36.0%  +0.01R    184  37.5%  +0.06R 
+  inside_bar_false_breakout   close       802  34.2%  -0.09R    258  33.3%  -0.11R    130  32.3%  -0.13R 
+  inside_bar_false_breakout   limit50     346  32.7%  -0.15R    103  32.0%  -0.16R     56  39.3%  +0.07R 
+  morning_evening_star        close        47  23.4%  -0.35R     17  29.4%  -0.17R      6  33.3%  -0.04R 
+  morning_evening_star        limit50      32  18.8%  -0.52R     12  33.3%  -0.05R      3  33.3%  -0.04R 
+  pin_bar                     close       778  32.3%  -0.15R    239  33.1%  -0.12R    101  37.6%  +0.02R 
+  pin_bar                     limit50     629  33.5%  -0.14R    200  33.5%  -0.13R     81  39.5%  +0.05R 
+  tweezer                     close       575  37.4%  +0.01R*   186  39.2%  +0.07R*    87  43.7%  +0.20R*
+  tweezer                     limit50     391  32.7%  -0.16R    123  33.3%  -0.14R     58  36.2%  -0.05R 
+
+=== 4h sell | random: 13797 trades, win rate 34.7%, avg -0.09R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close      1494  35.0%  -0.09R    545  37.2%  -0.03R    205  39.0%  +0.02R 
+  doji                        limit50     643  33.9%  -0.12R    231  36.8%  -0.04R     90  33.3%  -0.15R 
+  dragonfly_gravestone        close       260  30.4%  -0.20R     82  30.5%  -0.20R     36  38.9%  +0.02R 
+  dragonfly_gravestone        limit50     201  32.8%  -0.15R     61  32.8%  -0.16R     25  36.0%  -0.10R 
+  engulfing                   close      1240  33.1%  -0.10R    476  35.9%  -0.02R    218  33.5%  -0.10R 
+  engulfing                   limit50     849  33.5%  -0.11R    324  29.9%  -0.23R    151  29.1%  -0.26R 
+  harami                      close       144  31.2%  -0.17R     36  22.2%  -0.43R     22  22.7%  -0.41R 
+  harami                      limit50     101  27.7%  -0.29R     27  33.3%  -0.12R     15  20.0%  -0.51R 
+  inside_bar_breakout         breakout   1289  34.5%  -0.04R    469  40.1%  +0.13R*   207  37.7%  +0.05R 
+  inside_bar_false_breakout   close       874  34.2%  -0.10R    315  36.5%  -0.03R    142  33.8%  -0.12R 
+  inside_bar_false_breakout   limit50     352  34.1%  -0.11R    124  33.9%  -0.11R     58  34.5%  -0.11R 
+  morning_evening_star        close        45  33.3%  -0.05R     13  46.2%  +0.34R      7  14.3%  -0.61R 
+  morning_evening_star        limit50      29  31.0%  -0.15R      8  25.0%  -0.32R      5   0.0%  -1.05R 
+  pin_bar                     close       603  33.3%  -0.11R    182  35.2%  -0.06R     77  33.8%  -0.12R 
+  pin_bar                     limit50     481  33.9%  -0.12R    140  33.6%  -0.13R     58  31.0%  -0.23R 
+  tweezer                     close       662  34.0%  -0.10R    240  37.9%  +0.02R    104  41.3%  +0.12R 
+  tweezer                     limit50     444  36.3%  -0.05R    162  34.6%  -0.10R     70  34.3%  -0.11R 
+
+=== 1d buy | random: 2283 trades, win rate 33.3%, avg -0.05R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close       231  33.3%  -0.05R     65  29.2%  -0.17R     18  33.3%  -0.04R 
+  doji                        limit50      96  33.3%  -0.06R     20  30.0%  -0.16R      5  40.0%  +0.15R 
+  dragonfly_gravestone        close        39  33.3%  -0.04R     11  45.5%  +0.32R      2  50.0%  +0.47R 
+  dragonfly_gravestone        limit50      30  36.7%  +0.05R      7  28.6%  -0.20R      1 100.0%  +1.94R 
+  engulfing                   close       173  39.9%  +0.17R     62  45.2%  +0.33R     32  50.0%  +0.47R 
+  engulfing                   limit50     118  41.5%  +0.20R     37  29.7%  -0.15R     17  29.4%  -0.16R 
+  harami                      close        17  11.8%  -0.69R      3  33.3%  -0.02R      1   0.0%  -1.03R 
+  harami                      limit50      13   0.0%  -1.05R*     2   0.0%  -1.04R      1   0.0%  -1.04R 
+  inside_bar_breakout         breakout    214  35.5%  +0.04R     65  35.4%  +0.04R     28  39.3%  +0.15R 
+  inside_bar_false_breakout   close       129  34.9%  +0.00R     46  37.0%  +0.07R     20  30.0%  -0.14R 
+  inside_bar_false_breakout   limit50      52  32.7%  -0.06R     16  37.5%  +0.08R      6  33.3%  -0.05R 
+  morning_evening_star        close         6  16.7%  -0.52R                      -                     -
+  morning_evening_star        limit50       5  20.0%  -0.43R                      -                     -
+  pin_bar                     close       105  32.4%  -0.07R     25  40.0%  +0.16R      8  50.0%  +0.47R 
+  pin_bar                     limit50      86  34.9%  -0.00R     19  36.8%  +0.06R      7  71.4%  +1.10R*
+  tweezer                     close        86  41.9%  +0.21R     28  46.4%  +0.35R     10  70.0%  +1.06R*
+  tweezer                     limit50      58  36.2%  +0.04R     19  36.8%  +0.06R      4  50.0%  +0.45R 
+
+=== 1d sell | random: 2283 trades, win rate 34.3%, avg -0.02R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close       231  31.6%  -0.10R     70  22.9%  -0.37R*    29  13.8%  -0.65R*
+  doji                        limit50     105  26.7%  -0.25R     31  16.1%  -0.58R*    15  20.0%  -0.47R 
+  dragonfly_gravestone        close        43  34.9%  +0.01R     10  20.0%  -0.45R      5  20.0%  -0.45R 
+  dragonfly_gravestone        limit50      35  31.4%  -0.11R      9  11.1%  -0.72R      5  20.0%  -0.46R 
+  engulfing                   close       188  32.4%  -0.06R     67  29.9%  -0.14R     29  31.0%  -0.10R 
+  engulfing                   limit50     129  31.8%  -0.09R     45  31.1%  -0.12R     18  22.2%  -0.39R 
+  harami                      close        19  15.8%  -0.57R      3   0.0%  -1.03R      1   0.0%  -1.02R 
+  harami                      limit50      13  15.4%  -0.59R      2   0.0%  -1.04R      1   0.0%  -1.05R 
+  inside_bar_breakout         breakout    233  38.6%  +0.13R     74  40.5%  +0.19R     27  40.7%  +0.19R 
+  inside_bar_false_breakout   close       125  32.8%  -0.07R     43  30.2%  -0.15R     16  37.5%  +0.07R 
+  inside_bar_false_breakout   limit50      48  29.2%  -0.18R     19  31.6%  -0.11R     11  45.5%  +0.31R 
+  morning_evening_star        close         6  33.3%  -0.03R      1   0.0%  -1.02R      1   0.0%  -1.02R 
+  morning_evening_star        limit50       5  40.0%  +0.15R      1   0.0%  -1.02R      1   0.0%  -1.02R 
+  pin_bar                     close       115  28.7%  -0.18R     32  28.1%  -0.20R     17  23.5%  -0.34R 
+  pin_bar                     limit50      93  26.9%  -0.24R     25  28.0%  -0.22R     15  33.3%  -0.06R 
+  tweezer                     close        91  41.8%  +0.21R     32  43.8%  +0.27R     12  58.3%  +0.69R 
+  tweezer                     limit50      60  45.0%  +0.30R     25  52.0%  +0.51R      9  55.6%  +0.61R 
+
+  cells: trades, win rate, average result in R after fees (+1R = gained what was risked).  * = win rate differs from random with |z| > 2
+
+Saved data/solusdt_book_setups_2020_2026.csv, results/solusdt_book_summary_2020_2026.csv, results/solusdt_book_by_year_2020_2026.csv
+Chart saved -> F:\ml project\results\solusdt_book_patterns_2020_2026.png
+### ichimoku SOLUSDT
+SOLUSDT: loaded 1h candles 2020-08-11 06:00:00+00:00 -> 2026-12-09 11:00:00+00:00  |  Ichimoku 9/26/52
+1h: 10952 trades | kijun on wrong side 1342 | still open at data end 11
+4h: 2629 trades | kijun on wrong side 353 | still open at data end 0
+1d: 415 trades | kijun on wrong side 39 | still open at data end 0
+
+=== 1h buy | random: 54907 trades, win rate 32.3%, avg -0.30R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce     2572  31.7%  -0.33R   1462  30.9%  -0.34R        0.80%
+  kumo_breakout    1074  38.7%  +0.01R*   460  36.5%  -0.04R        1.87%
+  kumo_twist        596  35.7%  -0.07R    309  38.8%  +0.07R*       2.12%
+  tk_cross         1098  33.9%  -0.17R    342  37.4%  -0.03R*       1.49%
+
+=== 1h sell | random: 54768 trades, win rate 33.8%, avg -0.26R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce     2709  33.4%  -0.29R   1513  33.3%  -0.28R        0.80%
+  kumo_breakout    1149  36.7%  -0.06R*   432  37.3%  -0.01R        1.76%
+  kumo_twist        636  36.9%  -0.03R    329  37.4%  +0.01R        2.00%
+  tk_cross         1118  37.1%  -0.07R*   338  42.6%  +0.12R*       1.41%
+
+=== 4h buy | random: 13806 trades, win rate 32.3%, avg -0.16R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce      654  32.6%  -0.14R    371  32.3%  -0.14R        1.87%
+  kumo_breakout     237  37.6%  +0.05R    101  40.6%  +0.17R        3.95%
+  kumo_twist        136  41.2%  +0.17R*    63  47.6%  +0.38R*       4.16%
+  tk_cross          264  35.2%  -0.03R     88  42.0%  +0.20R        3.10%
+
+=== 4h sell | random: 13797 trades, win rate 34.7%, avg -0.09R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce      644  36.0%  -0.05R    330  34.5%  -0.10R        1.65%
+  kumo_breakout     272  37.1%  +0.04R     99  35.4%  -0.00R        3.77%
+  kumo_twist        146  37.0%  +0.04R     69  39.1%  +0.13R        3.97%
+  tk_cross          276  37.7%  +0.04R     98  36.7%  +0.02R        2.73%
+
+=== 1d buy | random: 2283 trades, win rate 33.3%, avg -0.05R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce       88  34.1%  -0.02R     57  45.6%  +0.32R        4.41%
+  kumo_breakout      40  45.0%  +0.32R     21  47.6%  +0.40R        9.26%
+  kumo_twist         27  44.4%  +0.31R     14  50.0%  +0.48R       10.20%
+  tk_cross           44  38.6%  +0.12R     11  36.4%  +0.06R        5.86%
+
+=== 1d sell | random: 2283 trades, win rate 34.3%, avg -0.02R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce      106  30.2%  -0.15R     57  22.8%  -0.37R        3.93%
+  kumo_breakout      42  52.4%  +0.55R*    18  44.4%  +0.31R       11.16%
+  kumo_twist         23  39.1%  +0.15R     14  42.9%  +0.26R       11.86%
+  tk_cross           45  35.6%  +0.04R     18  27.8%  -0.19R        8.06%
+
+  cells: trades, win rate, average result in R after fees.  * = |z| > 2 vs random win rate
+
+Saved data/solusdt_ichimoku_setups_2020_2026.csv, results/solusdt_ichimoku_summary_2020_2026.csv, results/solusdt_ichimoku_by_year_2020_2026.csv
+Chart saved -> F:\ml project\results\solusdt_ichimoku_2020_2026.png
+### pattern DOTUSDT
+DOTUSDT: loaded 1h candles 2020-08-18 23:00:00+00:00 -> 2026-12-09 11:00:00+00:00
+1h: 55285 candles | 73916 trades | no fill 13341 | still open at data end 5 | zero risk 110 | random baseline 107816
+4h: 13822 candles | 19640 trades | no fill 3563 | still open at data end 12 | zero risk 2 | random baseline 27373
+1d: 2305 candles | 3075 trades | no fill 617 | still open at data end 7 | zero risk 0 | random baseline 4548
+
+=== 1h buy | random: 54028 trades, win rate 31.1%, avg -0.36R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close      5769  31.1%  -0.38R   1690  32.4%  -0.33R    667  31.5%  -0.35R 
+  doji                        limit50    2584  32.0%  -0.37R    764  31.4%  -0.36R    332  30.4%  -0.39R 
+  dragonfly_gravestone        close      1233  30.7%  -0.34R    345  30.1%  -0.35R    165  28.5%  -0.39R 
+  dragonfly_gravestone        limit50     976  32.1%  -0.37R    286  31.8%  -0.36R    142  34.5%  -0.27R 
+  engulfing                   close      4463  31.9%  -0.23R   1373  31.3%  -0.24R    629  28.9%  -0.31R 
+  engulfing                   limit50    3077  30.6%  -0.35R    979  32.0%  -0.29R    443  30.2%  -0.34R 
+  harami                      close       524  28.6%  -0.38R    101  28.7%  -0.40R     55  30.9%  -0.31R 
+  harami                      limit50     320  32.2%  -0.32R     58  31.0%  -0.36R     36  33.3%  -0.29R 
+  inside_bar_breakout         breakout   4104  28.8%  -0.29R*  1294  26.8%  -0.34R*   566  26.3%  -0.36R*
+  inside_bar_false_breakout   close      2615  31.1%  -0.33R    818  33.6%  -0.24R    395  37.2%  -0.14R*
+  inside_bar_false_breakout   limit50    1166  31.3%  -0.34R    377  32.4%  -0.29R    186  36.0%  -0.20R 
+  morning_evening_star        close       186  35.5%  -0.06R     38  28.9%  -0.24R     22  27.3%  -0.29R 
+  morning_evening_star        limit50     130  36.2%  -0.10R     30  26.7%  -0.36R     16  31.2%  -0.23R 
+  pin_bar                     close      3453  30.6%  -0.35R    948  31.0%  -0.32R    474  30.0%  -0.34R 
+  pin_bar                     limit50    2775  31.7%  -0.38R    784  32.8%  -0.34R    397  33.5%  -0.30R 
+  tweezer                     close      2371  31.0%  -0.34R    724  30.7%  -0.33R    342  29.5%  -0.36R 
+  tweezer                     limit50    1584  31.2%  -0.39R    492  28.9%  -0.44R    235  27.2%  -0.49R 
+
+=== 1h sell | random: 53788 trades, win rate 34.7%, avg -0.26R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close      5763  33.8%  -0.31R   2125  33.8%  -0.32R    874  32.7%  -0.37R 
+  doji                        limit50    2286  32.9%  -0.34R    816  32.7%  -0.35R    372  31.5%  -0.40R 
+  dragonfly_gravestone        close      1044  33.5%  -0.27R    345  33.6%  -0.28R    185  31.9%  -0.35R 
+  dragonfly_gravestone        limit50     826  32.9%  -0.36R    280  35.4%  -0.28R    148  31.8%  -0.41R 
+  engulfing                   close      4653  34.5%  -0.16R   1705  34.3%  -0.17R    865  34.7%  -0.16R 
+  engulfing                   limit50    3209  33.4%  -0.27R   1184  31.8%  -0.32R*   590  33.2%  -0.28R 
+  harami                      close       475  36.6%  -0.16R    116  30.2%  -0.37R     57  33.3%  -0.25R 
+  harami                      limit50     284  35.2%  -0.24R     72  33.3%  -0.29R     36  36.1%  -0.20R 
+  inside_bar_breakout         breakout   4184  31.8%  -0.20R*  1473  32.0%  -0.19R*   697  32.3%  -0.20R 
+  inside_bar_false_breakout   close      2704  35.8%  -0.19R    979  35.3%  -0.21R    468  34.6%  -0.23R 
+  inside_bar_false_breakout   limit50    1117  34.0%  -0.25R    394  32.7%  -0.28R    207  28.0%  -0.42R*
+  morning_evening_star        close       192  40.1%  +0.08R     41  36.6%  -0.05R     23  34.8%  -0.08R 
+  morning_evening_star        limit50     146  40.4%  +0.04R     33  33.3%  -0.22R     18  22.2%  -0.52R 
+  pin_bar                     close      2935  33.1%  -0.28R    998  31.2%  -0.35R*   512  32.2%  -0.33R 
+  pin_bar                     limit50    2378  32.4%  -0.37R*   827  32.0%  -0.39R    418  33.0%  -0.37R 
+  tweezer                     close      2672  35.7%  -0.20R   1021  35.7%  -0.20R    496  34.9%  -0.24R 
+  tweezer                     limit50    1718  35.2%  -0.26R    679  35.9%  -0.23R    338  35.2%  -0.27R 
+
+=== 4h buy | random: 13705 trades, win rate 30.9%, avg -0.21R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close      1534  30.4%  -0.24R    382  30.9%  -0.20R    144  34.0%  -0.10R 
+  doji                        limit50     685  32.6%  -0.18R    170  33.5%  -0.13R     70  34.3%  -0.10R 
+  dragonfly_gravestone        close       296  28.7%  -0.26R     65  24.6%  -0.37R     34  26.5%  -0.30R 
+  dragonfly_gravestone        limit50     238  31.9%  -0.19R     54  35.2%  -0.08R     27  33.3%  -0.12R 
+  engulfing                   close      1139  33.5%  -0.09R    301  33.2%  -0.09R    142  34.5%  -0.04R 
+  engulfing                   limit50     785  31.6%  -0.18R    210  36.2%  -0.03R    102  38.2%  +0.04R 
+  harami                      close       124  28.2%  -0.27R     19  36.8%  -0.01R     12  33.3%  -0.11R 
+  harami                      limit50      76  32.9%  -0.14R     10  50.0%  +0.38R      7  57.1%  +0.59R 
+  inside_bar_breakout         breakout   1218  31.3%  -0.14R    348  32.8%  -0.08R    174  35.1%  -0.01R 
+  inside_bar_false_breakout   close       836  30.1%  -0.22R    206  30.6%  -0.19R     97  33.0%  -0.12R 
+  inside_bar_false_breakout   limit50     377  32.1%  -0.17R    105  34.3%  -0.08R     55  40.0%  +0.09R 
+  morning_evening_star        close        43  34.9%  -0.00R     11  36.4%  +0.04R      5  20.0%  -0.45R 
+  morning_evening_star        limit50      29  34.5%  -0.03R      9  33.3%  -0.08R      4  25.0%  -0.31R 
+  pin_bar                     close       818  29.0%  -0.26R    181  28.7%  -0.24R     82  30.5%  -0.19R 
+  pin_bar                     limit50     662  30.8%  -0.23R    146  35.6%  -0.06R     63  31.7%  -0.17R 
+  tweezer                     close       553  35.1%  -0.08R*   132  39.4%  +0.07R*    61  36.1%  -0.04R 
+  tweezer                     limit50     369  32.0%  -0.19R     80  38.8%  +0.04R     36  25.0%  -0.38R 
+
+=== 4h sell | random: 13668 trades, win rate 35.7%, avg -0.07R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close      1537  38.1%  -0.01R    640  41.2%  +0.07R*   255  38.8%  -0.00R 
+  doji                        limit50     678  37.8%  -0.02R    274  40.1%  +0.04R    124  39.5%  +0.00R 
+  dragonfly_gravestone        close       245  35.5%  -0.06R     81  40.7%  +0.08R     37  35.1%  -0.11R 
+  dragonfly_gravestone        limit50     207  34.8%  -0.11R     67  34.3%  -0.13R     31  29.0%  -0.32R 
+  engulfing                   close      1278  36.5%  -0.00R    532  40.0%  +0.10R*   240  40.4%  +0.10R 
+  engulfing                   limit50     880  33.6%  -0.12R    365  36.4%  -0.05R    171  33.3%  -0.14R 
+  harami                      close       126  23.0%  -0.45R*    37  27.0%  -0.34R     22  27.3%  -0.33R 
+  harami                      limit50      78  26.9%  -0.34R     24  33.3%  -0.17R     13  30.8%  -0.24R 
+  inside_bar_breakout         breakout   1258  33.5%  -0.07R    528  33.9%  -0.06R    234  31.6%  -0.13R 
+  inside_bar_false_breakout   close       837  35.7%  -0.05R    349  37.2%  -0.02R    161  34.2%  -0.11R 
+  inside_bar_false_breakout   limit50     370  35.1%  -0.08R    144  34.7%  -0.10R     71  28.2%  -0.31R 
+  morning_evening_star        close        39  33.3%  -0.06R     14  42.9%  +0.23R      8  50.0%  +0.46R 
+  morning_evening_star        limit50      33  39.4%  +0.09R     13  38.5%  +0.06R      7  42.9%  +0.22R 
+  pin_bar                     close       663  37.6%  +0.00R    237  41.4%  +0.10R    109  43.1%  +0.15R 
+  pin_bar                     limit50     561  38.1%  -0.01R    203  40.9%  +0.06R     95  42.1%  +0.09R 
+  tweezer                     close       655  34.4%  -0.10R    277  35.0%  -0.09R    116  33.6%  -0.13R 
+  tweezer                     limit50     413  31.2%  -0.22R    172  30.8%  -0.24R     73  30.1%  -0.25R 
+
+=== 1d buy | random: 2276 trades, win rate 29.9%, avg -0.16R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close       234  34.2%  -0.03R     31  41.9%  +0.21R     19  42.1%  +0.22R 
+  doji                        limit50     109  30.3%  -0.15R     17  47.1%  +0.36R     11  54.5%  +0.59R 
+  dragonfly_gravestone        close        47  40.4%  +0.17R     10  30.0%  -0.14R      8  37.5%  +0.09R 
+  dragonfly_gravestone        limit50      33  36.4%  +0.04R      6  33.3%  -0.05R      4  50.0%  +0.45R 
+  engulfing                   close       185  31.9%  -0.08R     39  35.9%  +0.05R     21  42.9%  +0.26R 
+  engulfing                   limit50     138  29.0%  -0.18R     30  36.7%  +0.06R     17  47.1%  +0.37R 
+  harami                      close        20  25.0%  -0.30R      1   0.0%  -1.01R                      -
+  harami                      limit50      17  41.2%  +0.18R      1   0.0%  -1.01R                      -
+  inside_bar_breakout         breakout    178  37.6%  +0.10R*    29  37.9%  +0.12R     15  33.3%  -0.02R 
+  inside_bar_false_breakout   close       134  36.6%  +0.05R     21  42.9%  +0.25R      8  50.0%  +0.46R 
+  inside_bar_false_breakout   limit50      60  31.7%  -0.10R      9  44.4%  +0.29R      2 100.0%  +1.94R*
+  morning_evening_star        close         6  33.3%  -0.01R                      -                     -
+  morning_evening_star        limit50       4  25.0%  -0.27R                      -                     -
+  pin_bar                     close       132  33.3%  -0.05R     26  30.8%  -0.11R     15  33.3%  -0.04R 
+  pin_bar                     limit50     104  31.7%  -0.11R     20  35.0%  -0.00R     10  40.0%  +0.15R 
+  tweezer                     close        99  28.3%  -0.20R      9  33.3%  -0.04R      3  66.7%  +0.96R 
+  tweezer                     limit50      73  28.8%  -0.19R      8  25.0%  -0.30R      2  50.0%  +0.44R 
+
+=== 1d sell | random: 2272 trades, win rate 37.1%, avg +0.06R after fees | break-even before fees: 33.3% ===
+  pattern                     entry                        raw                  trend            trend+level
+  doji                        close       235  36.2%  +0.03R    115  37.4%  +0.06R     28  46.4%  +0.32R 
+  doji                        limit50      95  44.2%  +0.27R     41  41.5%  +0.18R     10  40.0%  +0.13R 
+  dragonfly_gravestone        close        32  31.2%  -0.11R     15  26.7%  -0.26R      3  66.7%  +0.92R 
+  dragonfly_gravestone        limit50      25  36.0%  +0.02R     11  27.3%  -0.26R      1   0.0%  -1.14R 
+  engulfing                   close       219  42.5%  +0.24R    118  39.8%  +0.15R     51  43.1%  +0.26R 
+  engulfing                   limit50     146  41.8%  +0.21R     74  43.2%  +0.25R     32  46.9%  +0.35R 
+  harami                      close        23  34.8%  +0.00R      6  50.0%  +0.45R      1 100.0%  +1.98R 
+  harami                      limit50      15  40.0%  +0.15R      4  50.0%  +0.42R                      -
+  inside_bar_breakout         breakout    207  40.1%  +0.17R    111  41.4%  +0.21R     41  43.9%  +0.29R 
+  inside_bar_false_breakout   close       123  35.8%  +0.02R     59  37.3%  +0.06R     24  50.0%  +0.45R 
+  inside_bar_false_breakout   limit50      49  34.7%  -0.01R     18  27.8%  -0.22R      7  14.3%  -0.62R 
+  morning_evening_star        close         6  33.3%  -0.02R      2  50.0%  +0.48R                      -
+  morning_evening_star        limit50       4  25.0%  -0.28R      1   0.0%  -1.03R                      -
+  pin_bar                     close        85  35.3%  +0.01R     42  33.3%  -0.06R     14  50.0%  +0.44R 
+  pin_bar                     limit50      64  37.5%  +0.06R     32  31.2%  -0.13R      8  37.5%  +0.05R 
+  tweezer                     close       102  36.3%  +0.04R     45  33.3%  -0.06R     24  33.3%  -0.06R 
+  tweezer                     limit50      72  44.4%  +0.28R     31  48.4%  +0.39R     16  43.8%  +0.24R 
+
+  cells: trades, win rate, average result in R after fees (+1R = gained what was risked).  * = win rate differs from random with |z| > 2
+
+Saved data/dotusdt_book_setups_2020_2026.csv, results/dotusdt_book_summary_2020_2026.csv, results/dotusdt_book_by_year_2020_2026.csv
+Chart saved -> F:\ml project\results\dotusdt_book_patterns_2020_2026.png
+### ichimoku DOTUSDT
+DOTUSDT: loaded 1h candles 2020-08-18 23:00:00+00:00 -> 2026-12-09 11:00:00+00:00  |  Ichimoku 9/26/52
+1h: 11160 trades | kijun on wrong side 1346 | still open at data end 9
+4h: 2702 trades | kijun on wrong side 277 | still open at data end 2
+1d: 414 trades | kijun on wrong side 44 | still open at data end 0
+
+=== 1h buy | random: 54028 trades, win rate 31.1%, avg -0.36R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce     2540  32.2%  -0.33R   1394  32.2%  -0.33R        0.75%
+  kumo_breakout    1115  33.3%  -0.17R    428  32.9%  -0.16R        1.64%
+  kumo_twist        647  32.8%  -0.17R    330  37.0%  -0.00R*       1.86%
+  tk_cross         1142  34.0%  -0.18R*   341  36.1%  -0.07R        1.33%
+
+=== 1h sell | random: 53788 trades, win rate 34.7%, avg -0.26R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce     2785  33.5%  -0.30R   1569  32.2%  -0.32R*       0.72%
+  kumo_breakout    1139  36.0%  -0.10R    457  37.2%  -0.03R        1.56%
+  kumo_twist        653  39.2%  +0.01R*   323  40.6%  +0.09R*       1.71%
+  tk_cross         1139  35.6%  -0.13R    381  35.7%  -0.10R        1.30%
+
+=== 4h buy | random: 13705 trades, win rate 30.9%, avg -0.21R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce      588  32.1%  -0.16R    347  31.4%  -0.18R        1.78%
+  kumo_breakout     251  32.7%  -0.10R    110  30.0%  -0.17R        3.56%
+  kumo_twist        150  33.3%  -0.07R     73  30.1%  -0.15R        3.98%
+  tk_cross          278  40.3%  +0.11R*    74  35.1%  -0.01R        2.73%
+
+=== 4h sell | random: 13668 trades, win rate 35.7%, avg -0.07R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce      723  35.0%  -0.10R    424  38.2%  +0.01R        1.50%
+  kumo_breakout     283  38.5%  +0.07R    102  37.3%  +0.05R        3.65%
+  kumo_twist        148  43.2%  +0.23R     93  46.2%  +0.34R*       4.54%
+  tk_cross          281  36.7%  +0.01R     98  39.8%  +0.11R        2.78%
+
+=== 1d buy | random: 2276 trades, win rate 29.9%, avg -0.16R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce       76  40.8%  +0.18R*    46  50.0%  +0.46R*       4.97%
+  kumo_breakout      34  35.3%  +0.03R     22  36.4%  +0.07R       10.40%
+  kumo_twist         24  25.0%  -0.28R     11  18.2%  -0.48R        9.79%
+  tk_cross           42  33.3%  -0.04R      9  33.3%  -0.02R        5.43%
+
+=== 1d sell | random: 2272 trades, win rate 37.1%, avg +0.06R after fees ===
+  signal                             raw              confirmed  median stop
+  kijun_bounce      120  36.7%  +0.04R     66  40.9%  +0.16R        3.53%
+  kumo_breakout      51  45.1%  +0.33R     13  53.8%  +0.59R        8.88%
+  kumo_twist         24  62.5%  +0.85R*    16  75.0%  +1.23R*      11.93%
+  tk_cross           43  44.2%  +0.29R     14  28.6%  -0.18R        7.09%
+
+  cells: trades, win rate, average result in R after fees.  * = |z| > 2 vs random win rate
+
+Saved data/dotusdt_ichimoku_setups_2020_2026.csv, results/dotusdt_ichimoku_summary_2020_2026.csv, results/dotusdt_ichimoku_by_year_2020_2026.csv
+Chart saved -> F:\ml project\results\dotusdt_ichimoku_2020_2026.png
+### dataset
+  ETHUSDT: 40213 trades (152 dropped for < 64 candles of history)
+  BNBUSDT: 37563 trades (134 dropped for < 64 candles of history)
+  LTCUSDT: 38065 trades (160 dropped for < 64 candles of history)
+  ADAUSDT: 35651 trades (141 dropped for < 64 candles of history)
+  XRPUSDT: 38047 trades (147 dropped for < 64 candles of history)
+  SOLUSDT: 25476 trades (118 dropped for < 64 candles of history)
+  DOTUSDT: 25707 trades (124 dropped for < 64 candles of history)
+
+=== split ===
+         trades  win_rate                     first                      last
+split                                                                        
+outside   56789  0.340260 2025-01-01 00:00:00+00:00 2026-12-09 04:00:00+00:00
+purged      163  0.288344 2021-05-19 00:00:00+00:00 2023-12-31 20:00:00+00:00
+train    153981  0.339289 2017-08-28 08:00:00+00:00 2023-12-31 16:00:00+00:00
+val       29789  0.335057 2024-01-01 00:00:00+00:00 2024-12-31 20:00:00+00:00
+
+=== trades and win rate by coin (train / val) ===
+          size         mean       
+split    train   val  train    val
+coin                              
+ADAUSDT  23281  4254  0.348  0.341
+BNBUSDT  25446  4198  0.333  0.343
+DOTUSDT  13745  4191  0.335  0.351
+ETHUSDT  27314  4292  0.335  0.333
+LTCUSDT  25385  4380  0.336  0.320
+SOLUSDT  13519  3979  0.345  0.328
+XRPUSDT  25291  4495  0.344  0.329
+
+=== trades and win rate by source / timeframe (train + val) ===
+                   trades  win_rate
+split source   tf                  
+train book     1d   17902     0.347
+               4h  118101     0.335
+      ichimoku 1d    2292     0.398
+               4h   15686     0.356
+val   book     1d    3414     0.326
+               4h   22728     0.332
+      ichimoku 1d     557     0.330
+               4h    3090     0.368
+
+=== inputs ===
+  tabular: 22 numbers + coin, source, signal, tf, direction, entry_type
+  empty (NaN) share, filled later from training data only:
+    ma200_dist_atr     1.4%
+    ma21_dist_atr      0.0%
+    ma21_slope_atr     0.0%
+    tk_gap_atr         0.6%
+    dist_cloud_atr     1.9%
+    cloud_thick_atr    1.9%
+    chikou_atr         0.1%
+    future_cloud_atr   1.4%
+    log_vol_ratio      0.0%
+    ret_6              0.0%
+    ret_24             0.1%
+  sequence: (240722, 64, 11)  (64 candles x 11 numbers)
+  trades with any missing candle in their 64-candle window: 10.0%
+
+Saved dataset_tab_7coins_2026.csv (240722 rows) and dataset_seq_7coins_2026.npz
+build exit 0

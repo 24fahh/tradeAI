@@ -5,6 +5,9 @@ plan.md
 .venv/
 __pycache__/
 
-# generated files (rebuilt by train.py)
+# generated files (data from download.py, checkpoints from training)
 data/
 *.pt
+
+# someone else's book: never commit it
+*.pdf

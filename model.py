@@ -1,26 +1,37 @@
-"""A tiny GPT-style language model, written from basic building blocks.
+"""Step 5b: a small transformer that scores one trade (probability that the target is hit first).
 
-The model reads a sequence of characters and predicts the next one.
+Input for one trade:
+  seq   (64, 11)  the last 64 candles before the signal (already mirrored for sells)
+  num   (N,)      the tabular numbers (scaled) + "was empty" flags; N = 0 for the "cat" variant
+  cat   (6,)      coin, source, signal, timeframe, direction, entry type, as integer ids
+
+How it works:
+  1. each candle -> a vector of `width` numbers (one linear layer)
+  2. the trade's own details -> one extra "trade token", put in front of the candles
+  3. learned position embeddings are added (position 0 = trade token, 1..64 = candles, oldest first)
+  4. transformer blocks, NO causal mask: all 64 candles are already in the past, so every
+     position may look at every other one
+  5. the trade token's final vector -> one number (a logit; sigmoid gives the win probability)
 """
 import math
+
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
 
 class SelfAttention(nn.Module):
-    """Causal multi-head self-attention: each position looks only at earlier positions."""
+    """Multi-head self-attention. causal=False: every position sees every position.
+    causal=True: each position sees only itself and earlier positions (used by ForwardGPT)."""
 
-    def __init__(self, n_embd, n_head, block_size, dropout):
+    def __init__(self, n_embd, n_head, dropout, causal=False):
         super().__init__()
         assert n_embd % n_head == 0
         self.n_head = n_head
+        self.causal = causal
         self.qkv = nn.Linear(n_embd, 3 * n_embd)   # query, key, value in one matmul
         self.proj = nn.Linear(n_embd, n_embd)
         self.drop = nn.Dropout(dropout)
-        # lower-triangular mask so tokens can't see the future
-        mask = torch.tril(torch.ones(block_size, block_size)).view(1, 1, block_size, block_size)
-        self.register_buffer("mask", mask)
 
     def forward(self, x):
         B, T, C = x.shape
@@ -31,7 +42,9 @@ class SelfAttention(nn.Module):
         v = v.view(B, T, self.n_head, C // self.n_head).transpose(1, 2)
 
         att = (q @ k.transpose(-2, -1)) / math.sqrt(k.size(-1))
-        att = att.masked_fill(self.mask[:, :, :T, :T] == 0, float("-inf"))
+        if self.causal:
+            future = torch.triu(torch.ones(T, T, dtype=torch.bool, device=x.device), diagonal=1)
+            att = att.masked_fill(future, float("-inf"))
         att = self.drop(F.softmax(att, dim=-1))
         y = att @ v                                            # (B, heads, T, head_dim)
         y = y.transpose(1, 2).contiguous().view(B, T, C)       # re-join heads
@@ -41,10 +54,10 @@ class SelfAttention(nn.Module):
 class Block(nn.Module):
     """Transformer block: attention + feed-forward, each with a residual connection."""
 
-    def __init__(self, n_embd, n_head, block_size, dropout):
+    def __init__(self, n_embd, n_head, dropout, causal=False):
         super().__init__()
         self.ln1 = nn.LayerNorm(n_embd)
-        self.attn = SelfAttention(n_embd, n_head, block_size, dropout)
+        self.attn = SelfAttention(n_embd, n_head, dropout, causal)
         self.ln2 = nn.LayerNorm(n_embd)
         self.mlp = nn.Sequential(
             nn.Linear(n_embd, 4 * n_embd),
@@ -59,16 +72,22 @@ class Block(nn.Module):
         return x
 
 
-class TinyGPT(nn.Module):
-    def __init__(self, vocab_size, block_size=128, n_embd=256, n_head=8, n_layer=6, dropout=0.1):
+class TradeTransformer(nn.Module):
+    def __init__(self, n_seq_features, n_numeric, cat_sizes, seq_len=64,
+                 width=64, n_head=4, n_layer=4, dropout=0.2, cat_dim=8):
         super().__init__()
-        self.block_size = block_size
-        self.tok_emb = nn.Embedding(vocab_size, n_embd)   # which character
-        self.pos_emb = nn.Embedding(block_size, n_embd)   # where in the sequence
+        self.candle_in = nn.Linear(n_seq_features, width)                  # candle -> vector
+        self.cat_emb = nn.ModuleList(nn.Embedding(n, cat_dim) for n in cat_sizes)  # one table per category
+        self.trade_in = nn.Sequential(                                     # trade details -> trade token
+            nn.Linear(cat_dim * len(cat_sizes) + n_numeric, width),
+            nn.GELU(),
+            nn.Linear(width, width),
+        )
+        self.pos_emb = nn.Embedding(seq_len + 1, width)                    # +1 for the trade token
         self.drop = nn.Dropout(dropout)
-        self.blocks = nn.Sequential(*[Block(n_embd, n_head, block_size, dropout) for _ in range(n_layer)])
-        self.ln_f = nn.LayerNorm(n_embd)
-        self.head = nn.Linear(n_embd, vocab_size, bias=False)
+        self.blocks = nn.Sequential(*[Block(width, n_head, dropout) for _ in range(n_layer)])
+        self.ln_f = nn.LayerNorm(width)
+        self.head = nn.Linear(width, 1)
         self.apply(self._init_weights)
 
     @staticmethod
@@ -78,26 +97,40 @@ class TinyGPT(nn.Module):
         if isinstance(m, nn.Linear) and m.bias is not None:
             nn.init.zeros_(m.bias)
 
-    def forward(self, idx, targets=None):
-        B, T = idx.shape
-        pos = torch.arange(T, device=idx.device)
-        x = self.drop(self.tok_emb(idx) + self.pos_emb(pos))
+    def forward(self, seq, num, cat):
+        B, T, _ = seq.shape
+        trade = torch.cat([emb(cat[:, i]) for i, emb in enumerate(self.cat_emb)] + [num], dim=1)
+        tok = self.trade_in(trade).unsqueeze(1)                            # (B, 1, width)
+        x = torch.cat([tok, self.candle_in(seq)], dim=1)                   # (B, 1 + T, width)
+        x = self.drop(x + self.pos_emb(torch.arange(T + 1, device=seq.device)))
         x = self.ln_f(self.blocks(x))
-        logits = self.head(x)
-        loss = None
-        if targets is not None:
-            loss = F.cross_entropy(logits.view(-1, logits.size(-1)), targets.view(-1))
-        return logits, loss
+        return self.head(x[:, 0]).squeeze(-1)                              # logit per trade
 
-    @torch.no_grad()
-    def generate(self, idx, max_new_tokens, temperature=0.8, top_k=40):
-        for _ in range(max_new_tokens):
-            idx_cond = idx[:, -self.block_size:]
-            logits, _ = self(idx_cond)
-            logits = logits[:, -1, :] / temperature
-            if top_k:
-                v, _ = torch.topk(logits, top_k)
-                logits[logits < v[:, [-1]]] = float("-inf")
-            next_id = torch.multinomial(F.softmax(logits, dim=-1), num_samples=1)
-            idx = torch.cat([idx, next_id], dim=1)
-        return idx
+
+class ForwardGPT(nn.Module):
+    """Step 5c (the user's design): reads candles left to right and, at EVERY candle, outputs
+    `n_out` numbers about the future. Causal mask: position t only sees candles 0..t.
+
+    Used twice, with separate weights:
+      guesser  inputs: candle numbers            outputs: how far up / down price goes in the next
+                                                          8 / 16 / 32 / 64 candles (log(1 + ATRs))
+      gate     inputs: candle numbers + the      outputs: one logit per horizon: "is this candle's
+               guesser's 8 outputs                        trade worth taking?"
+    """
+
+    def __init__(self, n_in, n_out, n_coins, block_size=256, width=64, n_head=4, n_layer=4, dropout=0.2):
+        super().__init__()
+        self.block_size = block_size
+        self.candle_in = nn.Linear(n_in, width)
+        self.coin_emb = nn.Embedding(n_coins, width)        # added to every candle of that coin
+        self.pos_emb = nn.Embedding(block_size, width)
+        self.drop = nn.Dropout(dropout)
+        self.blocks = nn.Sequential(*[Block(width, n_head, dropout, causal=True) for _ in range(n_layer)])
+        self.ln_f = nn.LayerNorm(width)
+        self.head = nn.Linear(width, n_out)
+        self.apply(TradeTransformer._init_weights)
+
+    def forward(self, x, coin):
+        B, T, _ = x.shape
+        h = self.candle_in(x) + self.coin_emb(coin).unsqueeze(1) + self.pos_emb(torch.arange(T, device=x.device))
+        return self.head(self.ln_f(self.blocks(self.drop(h))))   # (B, T, n_out)

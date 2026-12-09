@@ -1,0 +1,171 @@
+=== test year 2025 | device cuda ===
+pattern / Ichimoku trades in 2025: 28943 (ADAUSDT, BNBUSDT, DOTUSDT, ETHUSDT, LTCUSDT, SOLUSDT, XRPUSDT)
+building 4h candles for the forward models ...
+
+=== 2025, all coins: average result per trade after fees, 95% ranges ===
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  random entries (4h + daily)           35567 trades ( 2189 times) | win  33.5% | avg -0.145R  [-0.16, -0.13]  weeks [-0.17, -0.12]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  every trade, no model                 28943 trades ( 2154 times) | win  34.5% | avg -0.098R  [-0.13, -0.07]  weeks [-0.14, -0.06]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  plain rule: 4h Kumo twist confirmed     184 trades (  144 times) | win  41.3% | avg +0.184R  [-0.05, +0.44]  weeks [-0.12, +0.52]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  logistic                               2790 trades (  994 times) | win  36.7% | avg +0.013R  [-0.08, +0.11]  weeks [-0.15, +0.18]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  boosting                               2399 trades (  857 times) | win  37.9% | avg +0.028R  [-0.08, +0.14]  weeks [-0.12, +0.18]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  transformer (full)                     2327 trades (  836 times) | win  38.4% | avg +0.058R  [-0.05, +0.17]  weeks [-0.12, +0.23]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  transformer (cat)                      1616 trades (  614 times) | win  37.3% | avg -0.036R  [-0.15, +0.08]  weeks [-0.19, +0.12]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  transformer (full, 3M)                 2182 trades (  833 times) | win  38.4% | avg +0.036R  [-0.07, +0.14]  weeks [-0.14, +0.20]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  transformer (cat, 3M)                  2038 trades (  664 times) | win  37.7% | avg -0.032R  [-0.15, +0.09]  weeks [-0.19, +0.14]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  forward 0.2M: every candle (h=64)     14882 trades ( 2126 times) | win  33.5% | avg +0.051R  [+0.02, +0.09]  weeks [-0.05, +0.16]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  forward 0.2M: coin-flip side          14882 trades ( 2126 times) | win  32.0% | avg -0.026R  [-0.05, +0.00]  weeks [-0.08, +0.03]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  forward 0.2M: always buy              14882 trades ( 2126 times) | win  30.0% | avg -0.087R  [-0.13, -0.04]  weeks [-0.27, +0.11]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  forward 0.2M: always sell             14882 trades ( 2126 times) | win  34.6% | avg +0.053R  [+0.01, +0.10]  weeks [-0.15, +0.26]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  forward 0.2M: gate p >= 0.431          1078 trades (  795 times) | win  35.0% | avg +0.117R  [+0.01, +0.23]  weeks [-0.23, +0.49]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  forward 0.2M slow gate: gate p >= 0.380   2184 trades (  995 times) | win  35.5% | avg +0.078R  [-0.00, +0.17]  weeks [-0.21, +0.39]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  forward 3M: every candle (h=64)       14882 trades ( 2126 times) | win  34.9% | avg +0.106R  [+0.07, +0.14]  weeks [-0.00, +0.22]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  forward 3M: coin-flip side            14882 trades ( 2126 times) | win  31.7% | avg -0.026R  [-0.05, +0.00]  weeks [-0.08, +0.03]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  forward 3M: always buy                14882 trades ( 2126 times) | win  29.8% | avg -0.082R  [-0.13, -0.04]  weeks [-0.27, +0.11]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  forward 3M: always sell               14882 trades ( 2126 times) | win  34.5% | avg +0.059R  [+0.01, +0.11]  weeks [-0.15, +0.26]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  forward 3M: gate p >= 0.271            5997 trades ( 2104 times) | win  34.6% | avg +0.101R  [+0.06, +0.14]  weeks [-0.03, +0.24]
+
+=== 2025, ETH only: average result per trade after fees, 95% ranges ===
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  random entries (4h + daily)            5078 trades ( 2188 times) | win  33.4% | avg -0.155R  [-0.18, -0.13]  weeks [-0.20, -0.11]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  every trade, no model                  4288 trades ( 1473 times) | win  34.3% | avg -0.111R  [-0.17, -0.05]  weeks [-0.19, -0.03]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  plain rule: 4h Kumo twist confirmed      35 trades (   35 times) | win  31.4% | avg -0.123R  [-0.56, +0.38]  weeks [-0.55, +0.39]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  logistic                                344 trades (  214 times) | win  35.8% | avg -0.010R  [-0.22, +0.21]  weeks [-0.29, +0.32]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  boosting                                336 trades (  193 times) | win  39.9% | avg +0.086R  [-0.15, +0.32]  weeks [-0.23, +0.41]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  transformer (full)                      399 trades (  232 times) | win  40.1% | avg +0.099R  [-0.11, +0.31]  weeks [-0.17, +0.40]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  transformer (cat)                       283 trades (  164 times) | win  29.0% | avg -0.293R  [-0.50, -0.09]  weeks [-0.52, -0.04]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  transformer (full, 3M)                  309 trades (  189 times) | win  36.2% | avg -0.024R  [-0.25, +0.22]  weeks [-0.25, +0.23]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  transformer (cat, 3M)                   414 trades (  215 times) | win  31.4% | avg -0.227R  [-0.43, -0.01]  weeks [-0.44, +0.02]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  forward 0.2M: every candle (h=64)      2126 trades ( 2126 times) | win  32.3% | avg +0.025R  [-0.03, +0.09]  weeks [-0.16, +0.22]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  forward 0.2M: coin-flip side           2126 trades ( 2126 times) | win  32.4% | avg -0.020R  [-0.08, +0.04]  weeks [-0.11, +0.06]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  forward 0.2M: always buy               2126 trades ( 2126 times) | win  31.0% | avg -0.017R  [-0.08, +0.04]  weeks [-0.23, +0.21]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  forward 0.2M: always sell              2126 trades ( 2126 times) | win  32.7% | avg -0.044R  [-0.10, +0.02]  weeks [-0.27, +0.19]
+  forward 0.2M: gate p >= 0.431             1 trades (    1 times) | win   0.0% | avg -1.058R
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  forward 0.2M slow gate: gate p >= 0.380    184 trades (  184 times) | win  37.0% | avg +0.063R  [-0.14, +0.29]  weeks [-0.32, +0.50]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  forward 3M: every candle (h=64)        2126 trades ( 2126 times) | win  33.7% | avg +0.049R  [-0.01, +0.11]  weeks [-0.11, +0.22]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  forward 3M: coin-flip side             2126 trades ( 2126 times) | win  32.7% | avg -0.013R  [-0.07, +0.05]  weeks [-0.09, +0.06]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  forward 3M: always buy                 2126 trades ( 2126 times) | win  32.2% | avg -0.012R  [-0.07, +0.05]  weeks [-0.21, +0.20]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  forward 3M: always sell                2126 trades ( 2126 times) | win  32.5% | avg -0.028R  [-0.08, +0.03]  weeks [-0.26, +0.21]
+F:\ml project\evaluate.py:70: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  sums = g.groupby(g["time"].dt.to_period("W"))["net_R"].agg(["sum", "size"])
+  forward 3M: gate p >= 0.271             129 trades (  129 times) | win  24.8% | avg -0.248R  [-0.46, -0.03]  weeks [-0.55, -0.03]
+
+=== 2025: buys vs sells of each model (all coins) ===
+  random entries (4h + daily)                  buy 17813 trades avg -0.169R | sell 17754 trades avg -0.121R
+  every trade, no model                        buy 14474 trades avg -0.120R | sell 14469 trades avg -0.077R
+  plain rule: 4h Kumo twist confirmed          buy    93 trades avg +0.068R | sell    91 trades avg +0.302R
+  logistic                                     buy   585 trades avg -0.022R | sell  2205 trades avg +0.022R
+  boosting                                     buy   826 trades avg -0.010R | sell  1573 trades avg +0.049R
+  transformer (full)                           buy   723 trades avg -0.021R | sell  1604 trades avg +0.094R
+  transformer (cat)                            buy   392 trades avg -0.127R | sell  1224 trades avg -0.007R
+  transformer (full, 3M)                       buy   683 trades avg -0.204R | sell  1499 trades avg +0.145R
+  transformer (cat, 3M)                        buy   548 trades avg -0.202R | sell  1490 trades avg +0.031R
+  forward 0.2M: every candle (h=64)            buy  6776 trades avg -0.013R | sell  8106 trades avg +0.104R
+  forward 0.2M: coin-flip side                 buy  7402 trades avg -0.085R | sell  7480 trades avg +0.033R
+  forward 0.2M: always buy                     buy 14882 trades avg -0.087R | sell     0
+  forward 0.2M: always sell                    buy     0 | sell 14882 trades avg +0.053R
+  forward 0.2M: gate p >= 0.431                buy     2 trades avg -0.713R | sell  1076 trades avg +0.118R
+  forward 0.2M slow gate: gate p >= 0.380      buy   193 trades avg +0.188R | sell  1991 trades avg +0.067R
+  forward 3M: every candle (h=64)              buy  6057 trades avg +0.053R | sell  8825 trades avg +0.143R
+  forward 3M: coin-flip side                   buy  7402 trades avg -0.088R | sell  7480 trades avg +0.036R
+  forward 3M: always buy                       buy 14882 trades avg -0.082R | sell     0
+  forward 3M: always sell                      buy     0 | sell 14882 trades avg +0.059R
+  forward 3M: gate p >= 0.271                  buy  2285 trades avg -0.141R | sell  3712 trades avg +0.250R
+
+=== 2025: $1,000 per model, 1% risk per trade, no leverage ===
+  every trade, no model                        $  570.83  ( -429.17, -42.9%) | taken   827 of 28943 | max drawdown 56.3% | worst streak 23 | every signal -28456.48
+  plain rule: 4h Kumo twist confirmed          $ 1390.58  ( +390.58, +39.1%) | taken   170 of   184 | max drawdown 13.7% | worst streak 11 | every signal   +338.19
+  logistic                                     $  747.72  ( -252.28, -25.2%) | taken   520 of  2790 | max drawdown 36.7% | worst streak 16 | every signal   +357.26
+  boosting                                     $  544.80  ( -455.20, -45.5%) | taken   518 of  2399 | max drawdown 52.0% | worst streak 21 | every signal   +681.37
+  transformer (full)                           $  850.02  ( -149.98, -15.0%) | taken   490 of  2327 | max drawdown 37.3% | worst streak 17 | every signal  +1348.75
+  transformer (cat)                            $ 1010.36  (  +10.36,  +1.0%) | taken   447 of  1616 | max drawdown 31.5% | worst streak 16 | every signal   -578.64
+  transformer (full, 3M)                       $  881.14  ( -118.86, -11.9%) | taken   487 of  2182 | max drawdown 27.5% | worst streak 14 | every signal   +789.62
+  transformer (cat, 3M)                        $  819.62  ( -180.38, -18.0%) | taken   496 of  2038 | max drawdown 51.7% | worst streak 22 | every signal   -643.50
+  forward 0.2M: every candle (h=64)            $ 1370.91  ( +370.91, +37.1%) | taken   591 of 14882 | max drawdown 29.6% | worst streak 17 | every signal  +7559.04
+  forward 0.2M: coin-flip side                 $  626.64  ( -373.36, -37.3%) | taken   660 of 14882 | max drawdown 48.6% | worst streak 18 | every signal  -3795.37
+  forward 0.2M: always buy                     $  313.92  ( -686.08, -68.6%) | taken   699 of 14882 | max drawdown 73.2% | worst streak 33 | every signal -12971.82
+  forward 0.2M: always sell                    $  874.63  ( -125.37, -12.5%) | taken   634 of 14882 | max drawdown 57.1% | worst streak 44 | every signal  +7828.26
+  forward 0.2M: gate p >= 0.431                $ 1468.87  ( +468.87, +46.9%) | taken   275 of  1078 | max drawdown 45.4% | worst streak 27 | every signal  +1258.15
+  forward 0.2M slow gate: gate p >= 0.380      $ 1601.82  ( +601.82, +60.2%) | taken   370 of  2184 | max drawdown 36.5% | worst streak 15 | every signal  +1694.29
+  forward 3M: every candle (h=64)              $ 1176.89  ( +176.89, +17.7%) | taken   579 of 14882 | max drawdown 26.5% | worst streak 11 | every signal +15806.86
+  forward 3M: coin-flip side                   $  646.12  ( -353.88, -35.4%) | taken   655 of 14882 | max drawdown 44.1% | worst streak 14 | every signal  -3832.77
+  forward 3M: always buy                       $  331.17  ( -668.83, -66.9%) | taken   708 of 14882 | max drawdown 71.4% | worst streak 27 | every signal -12277.64
+  forward 3M: always sell                      $  815.38  ( -184.62, -18.5%) | taken   622 of 14882 | max drawdown 60.2% | worst streak 42 | every signal  +8845.99
+  forward 3M: gate p >= 0.271                  $ 1064.03  (  +64.03,  +6.4%) | taken   588 of  5997 | max drawdown 39.1% | worst streak 18 | every signal  +6053.60
+
+Saved results/test_2025.csv, results/accounts_2025.csv, results/equity_2025.png
+exit 0

@@ -1,0 +1,90 @@
+torch 2.15.0+rocm10.2.0 | device: cuda (AMD Radeon RX 9060 XT)
+dataset 7coins, inputs cat: fit 2017-2022 122743 | choose 2023 30998 | check 2024 29602
+0.213M parameters
+  seed 0 epoch  1 | fit loss 0.6428 | 2023 AUC 0.4933 * | 11s
+  seed 0 epoch  2 | fit loss 0.6413 | 2023 AUC 0.5015 * | 20s
+  seed 0 epoch  3 | fit loss 0.6402 | 2023 AUC 0.5028 * | 30s
+  seed 0 epoch  4 | fit loss 0.6393 | 2023 AUC 0.5035 * | 39s
+  seed 0 epoch  5 | fit loss 0.6386 | 2023 AUC 0.5022 | 49s
+  seed 0 epoch  6 | fit loss 0.6375 | 2023 AUC 0.4998 | 58s
+  seed 0 epoch  7 | fit loss 0.6372 | 2023 AUC 0.5009 | 68s
+  seed 0: best epoch 4, 2023 AUC 0.5035
+  seed 1 epoch  1 | fit loss 0.6428 | 2023 AUC 0.4926 * | 10s
+  seed 1 epoch  2 | fit loss 0.6405 | 2023 AUC 0.4994 * | 19s
+  seed 1 epoch  3 | fit loss 0.6393 | 2023 AUC 0.5016 * | 29s
+  seed 1 epoch  4 | fit loss 0.6386 | 2023 AUC 0.5002 | 39s
+  seed 1 epoch  5 | fit loss 0.6379 | 2023 AUC 0.5027 * | 49s
+  seed 1 epoch  6 | fit loss 0.6366 | 2023 AUC 0.5025 | 58s
+  seed 1 epoch  7 | fit loss 0.6359 | 2023 AUC 0.5099 * | 68s
+  seed 1 epoch  8 | fit loss 0.6354 | 2023 AUC 0.5081 | 78s
+  seed 1 epoch  9 | fit loss 0.6348 | 2023 AUC 0.5009 | 87s
+  seed 1 epoch 10 | fit loss 0.6340 | 2023 AUC 0.5070 | 97s
+  seed 1: best epoch 7, 2023 AUC 0.5099
+  seed 2 epoch  1 | fit loss 0.6429 | 2023 AUC 0.4879 * | 10s
+  seed 2 epoch  2 | fit loss 0.6413 | 2023 AUC 0.4930 * | 19s
+  seed 2 epoch  3 | fit loss 0.6400 | 2023 AUC 0.4997 * | 29s
+  seed 2 epoch  4 | fit loss 0.6390 | 2023 AUC 0.4973 | 38s
+  seed 2 epoch  5 | fit loss 0.6381 | 2023 AUC 0.5004 * | 48s
+  seed 2 epoch  6 | fit loss 0.6371 | 2023 AUC 0.5002 | 58s
+  seed 2 epoch  7 | fit loss 0.6361 | 2023 AUC 0.5033 * | 67s
+  seed 2 epoch  8 | fit loss 0.6354 | 2023 AUC 0.5029 | 77s
+  seed 2 epoch  9 | fit loss 0.6344 | 2023 AUC 0.5032 | 86s
+  seed 2 epoch 10 | fit loss 0.6337 | 2023 AUC 0.4997 | 96s
+  seed 2: best epoch 7, 2023 AUC 0.5033
+
+[transformer] choosing the cut-off on 2023 (AUC 0.506, seeds averaged; 2023 also picked the epoch, so this is a little flattering):
+  top 10% (p >= 0.425)                   3100 trades ( 1027 times) | win  34.1% | avg -0.183R  [-0.27, -0.09]
+  top 20% (p >= 0.393)                   6200 trades ( 1540 times) | win  33.7% | avg -0.185R  [-0.25, -0.12]
+  top 30% (p >= 0.368)                   9300 trades ( 1815 times) | win  32.9% | avg -0.207R  [-0.26, -0.15]
+  top 40% (p >= 0.347)                  12399 trades ( 1985 times) | win  33.0% | avg -0.200R  [-0.25, -0.15]
+  top 50% (p >= 0.330)                  15499 trades ( 2063 times) | win  33.2% | avg -0.192R  [-0.23, -0.15]
+  -> cut-off p >= 0.425 (top 10% of 2023)
+
+=== 2024 (validation), all coins: average result per trade after fees, 95% range ===
+  random entries (4h + daily)           35590 trades ( 2195 times) | win  33.8% | avg -0.143R  [-0.16, -0.13]
+  every trade, no model                 29602 trades ( 2178 times) | win  33.5% | avg -0.133R  [-0.16, -0.10]
+  plain rule: 4h Kumo twist confirmed     178 trades (  153 times) | win  39.9% | avg +0.124R  [-0.11, +0.34]
+  transformer (cat): p >= 0.425          2034 trades (  771 times) | win  39.7% | avg +0.023R  [-0.08, +0.12]  AUC 0.514
+  logistic: p >= 0.390                   2760 trades (baseline run)    | win  35.7% | avg -0.025R  [-0.11, +0.06]  AUC 0.519
+  boosting: p >= 0.418                   2169 trades (baseline run)    | win  34.9% | avg -0.076R  [-0.18, +0.03]  AUC 0.512
+
+=== 2024 (validation), ETH only: average result per trade after fees, 95% range ===
+  random entries (4h + daily)            5093 trades ( 2194 times) | win  34.0% | avg -0.158R  [-0.19, -0.13]
+  every trade, no model                  4259 trades ( 1470 times) | win  33.2% | avg -0.160R  [-0.22, -0.10]
+  plain rule: 4h Kumo twist confirmed      23 trades (   23 times) | win  47.8% | avg +0.353R  [-0.28, +0.99]
+  transformer (cat): p >= 0.425           353 trades (  198 times) | win  33.7% | avg -0.183R  [-0.39, +0.04]  AUC 0.505
+  logistic: p >= 0.390                    305 trades (baseline run)    | win  35.4% | avg -0.042R  [-0.25, +0.17]  AUC 0.489
+  boosting: p >= 0.418                    307 trades (baseline run)    | win  31.9% | avg -0.183R  [-0.40, +0.04]  AUC 0.507
+
+=== 2024: transformer's top-ranked trades (no cut-off) ===
+  all coins: top 10%                     2960 trades ( 1018 times) | win  39.8% | avg +0.030R  [-0.05, +0.12]
+  all coins: top 20%                     5920 trades ( 1515 times) | win  37.2% | avg -0.040R  [-0.10, +0.03]
+  all coins: top 30%                     8880 trades ( 1796 times) | win  35.7% | avg -0.076R  [-0.13, -0.02]
+  all coins: top 50%                    14801 trades ( 2025 times) | win  34.1% | avg -0.117R  [-0.16, -0.07]
+  ETH only: top 10%                       425 trades (  238 times) | win  33.9% | avg -0.173R  [-0.36, +0.02]
+  ETH only: top 20%                       851 trades (  451 times) | win  34.1% | avg -0.156R  [-0.29, -0.00]
+  ETH only: top 30%                      1277 trades (  642 times) | win  34.3% | avg -0.141R  [-0.26, -0.03]
+  ETH only: top 50%                      2129 trades (  971 times) | win  33.9% | avg -0.148R  [-0.24, -0.06]
+
+=== 2024, all coins: what the transformer took ===
+                           trades  win_rate  avg_R
+    source   tf direction                         
+    book     1d buy            10     0.500  0.440
+                sell           85     0.247 -0.327
+             4h buy           225     0.382 -0.027
+                sell         1299     0.399  0.015
+    ichimoku 1d sell           46     0.348 -0.028
+             4h buy            58     0.448  0.209
+                sell          311     0.437  0.151
+             trades  win_rate  avg_R
+    coin                            
+    ADAUSDT     372     0.438  0.169
+    BNBUSDT     161     0.404  0.006
+    DOTUSDT     200     0.450  0.215
+    ETHUSDT     353     0.337 -0.183
+    LTCUSDT     209     0.373 -0.057
+    SOLUSDT     340     0.374 -0.011
+    XRPUSDT     399     0.416  0.053
+
+Saved results\transformer_7coins_cat_2024.csv and models\transformer_7coins_cat.pt
+cat exit 0

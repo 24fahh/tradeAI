@@ -1,0 +1,165 @@
+torch 2.15.0+rocm10.2.0 | device: cuda (AMD Radeon RX 9060 XT)
+  ADAUSDT: 14705 4h candles, fit 10319, 2023 2190, 2024 2196
+  BNBUSDT: 15678 4h candles, fit 11292, 2023 2190, 2024 2196
+  DOTUSDT: 9577 4h candles, fit 5191, 2023 2190, 2024 2196
+  ETHUSDT: 16163 4h candles, fit 11777, 2023 2190, 2024 2196
+  LTCUSDT: 15456 4h candles, fit 11070, 2023 2190, 2024 2196
+  SOLUSDT: 9623 4h candles, fit 5237, 2023 2190, 2024 2196
+  XRPUSDT: 14602 4h candles, fit 10216, 2023 2190, 2024 2196
+
+[guesser, block 0 held out] trains on regions (1, 2): 52911 targets (h=8), 52473 window starts, 0.218M parameters
+  [guesser, block 0 held out] step   100 | fit loss 0.5069 | 2023 loss 0.5135 * | 3s
+  [guesser, block 0 held out] step   200 | fit loss 0.5014 | 2023 loss 0.5051 * | 5s
+  [guesser, block 0 held out] step   300 | fit loss 0.4829 | 2023 loss 0.5087 | 8s
+  [guesser, block 0 held out] step   400 | fit loss 0.4987 | 2023 loss 0.5130 | 10s
+  [guesser, block 0 held out] step   500 | fit loss 0.4908 | 2023 loss 0.5118 | 12s
+  [guesser, block 0 held out] step   600 | fit loss 0.4944 | 2023 loss 0.5128 | 15s
+  [guesser, block 0 held out] step   700 | fit loss 0.4650 | 2023 loss 0.5161 | 17s
+  [guesser, block 0 held out] step   800 | fit loss 0.4614 | 2023 loss 0.5208 | 19s
+  [guesser, block 0 held out] best step 200, 2023 loss 0.5051
+
+[guesser, block 1 held out] trains on regions (0, 2): 40466 targets (h=8), 38444 window starts, 0.218M parameters
+  [guesser, block 1 held out] step   100 | fit loss 0.5052 | 2023 loss 0.5144 * | 2s
+  [guesser, block 1 held out] step   200 | fit loss 0.5007 | 2023 loss 0.5277 | 5s
+  [guesser, block 1 held out] step   300 | fit loss 0.4785 | 2023 loss 0.5376 | 7s
+  [guesser, block 1 held out] step   400 | fit loss 0.4922 | 2023 loss 0.5477 | 9s
+  [guesser, block 1 held out] step   500 | fit loss 0.4906 | 2023 loss 0.5385 | 12s
+  [guesser, block 1 held out] step   600 | fit loss 0.4689 | 2023 loss 0.5685 | 14s
+  [guesser, block 1 held out] step   700 | fit loss 0.4825 | 2023 loss 0.5711 | 16s
+  [guesser, block 1 held out] best step 100, 2023 loss 0.5144
+
+[guesser, block 2 held out] trains on regions (0, 1): 32967 targets (h=8), 32657 window starts, 0.218M parameters
+  [guesser, block 2 held out] step   100 | fit loss 0.5009 | 2023 loss 0.5128 * | 2s
+  [guesser, block 2 held out] step   200 | fit loss 0.5138 | 2023 loss 0.5091 * | 5s
+  [guesser, block 2 held out] step   300 | fit loss 0.5111 | 2023 loss 0.5248 | 7s
+  [guesser, block 2 held out] step   400 | fit loss 0.5012 | 2023 loss 0.5423 | 9s
+  [guesser, block 2 held out] step   500 | fit loss 0.4955 | 2023 loss 0.5704 | 12s
+  [guesser, block 2 held out] step   600 | fit loss 0.4770 | 2023 loss 0.5611 | 14s
+  [guesser, block 2 held out] step   700 | fit loss 0.4785 | 2023 loss 0.5851 | 16s
+  [guesser, block 2 held out] step   800 | fit loss 0.4815 | 2023 loss 0.5926 | 19s
+  [guesser, block 2 held out] best step 200, 2023 loss 0.5091
+
+[guesser, final] trains on regions (0, 1, 2): 63172 targets (h=8), 63317 window starts, 0.218M parameters
+  [guesser, final] step   100 | fit loss 0.5018 | 2023 loss 0.5128 * | 2s
+  [guesser, final] step   200 | fit loss 0.4920 | 2023 loss 0.5075 * | 5s
+  [guesser, final] step   300 | fit loss 0.4875 | 2023 loss 0.5077 | 7s
+  [guesser, final] step   400 | fit loss 0.4878 | 2023 loss 0.5076 | 9s
+  [guesser, final] step   500 | fit loss 0.4856 | 2023 loss 0.5112 | 12s
+  [guesser, final] step   600 | fit loss 0.4998 | 2023 loss 0.5069 * | 14s
+  [guesser, final] step   700 | fit loss 0.5001 | 2023 loss 0.5145 | 16s
+  [guesser, final] step   800 | fit loss 0.4773 | 2023 loss 0.5138 | 19s
+  [guesser, final] step   900 | fit loss 0.4824 | 2023 loss 0.5257 | 21s
+  [guesser, final] step  1000 | fit loss 0.4919 | 2023 loss 0.5482 | 24s
+  [guesser, final] step  1100 | fit loss 0.4948 | 2023 loss 0.5496 | 26s
+  [guesser, final] step  1200 | fit loss 0.4890 | 2023 loss 0.5282 | 28s
+  [guesser, final] best step 600, 2023 loss 0.5069
+
+=== guesser on 2023 (0.50 = a good median; direction: bigger guessed side was the bigger real side) ===
+  h= 8: real up >= guess 0.478 | real down >= guess 0.463 | direction right 0.519 | typical guess up 1.18 / down 1.29 ATR
+  h=16: real up >= guess 0.474 | real down >= guess 0.445 | direction right 0.532 | typical guess up 1.78 / down 1.87 ATR
+  h=32: real up >= guess 0.495 | real down >= guess 0.423 | direction right 0.529 | typical guess up 2.68 / down 2.83 ATR
+  h=64: real up >= guess 0.478 | real down >= guess 0.387 | direction right 0.529 | typical guess up 4.18 / down 4.20 ATR
+
+[gate] 257629 out-of-fold trades to learn from (33.7% made money), 63317 window starts
+  [gate] step   100 | fit loss 0.6307 | 2023 loss 0.6638 * | 2s
+  [gate] step   200 | fit loss 0.6350 | 2023 loss 0.6651 | 5s
+  [gate] step   300 | fit loss 0.6358 | 2023 loss 0.6665 | 7s
+  [gate] step   400 | fit loss 0.6304 | 2023 loss 0.6731 | 9s
+  [gate] step   500 | fit loss 0.6426 | 2023 loss 0.6800 | 12s
+  [gate] step   600 | fit loss 0.6307 | 2023 loss 0.6840 | 14s
+  [gate] step   700 | fit loss 0.6288 | 2023 loss 0.6894 | 16s
+  [gate] best step 100, 2023 loss 0.6638
+
+=== 2023: every candle (no gate), coin-flip direction, and the gate's top trades ===
+  -- h = 8 candles (gate AUC on 2023: 0.525)
+  h=8 every candle, guessed side        15323 trades ( 2189 times) | win  32.1% | avg -0.121R  [-0.15, -0.09]
+  h=8 every candle, coin-flip side      15323 trades ( 2189 times) | win  30.3% | avg -0.206R  [-0.23, -0.18]
+  h=8 gate top 10% (p >= 0.461)          1533 trades (  897 times) | win  33.6% | avg +0.003R  [-0.09, +0.09]
+  h=8 gate top 20% (p >= 0.429)          3065 trades ( 1297 times) | win  33.3% | avg -0.031R  [-0.10, +0.04]
+  h=8 gate top 30% (p >= 0.404)          4597 trades ( 1520 times) | win  34.3% | avg -0.024R  [-0.08, +0.04]
+  h=8 gate top 40% (p >= 0.382)          6129 trades ( 1699 times) | win  33.7% | avg -0.057R  [-0.11, +0.00]
+  h=8 gate top 50% (p >= 0.363)          7662 trades ( 1845 times) | win  33.2% | avg -0.085R  [-0.14, -0.03]
+  -- h = 16 candles (gate AUC on 2023: 0.523)
+  h=16 every candle, guessed side       15323 trades ( 2189 times) | win  31.9% | avg -0.055R  [-0.09, -0.02]
+  h=16 every candle, coin-flip side     15323 trades ( 2189 times) | win  29.9% | avg -0.155R  [-0.18, -0.13]
+  h=16 gate top 10% (p >= 0.480)         1533 trades (  909 times) | win  30.0% | avg +0.016R  [-0.06, +0.10]
+  h=16 gate top 20% (p >= 0.441)         3065 trades ( 1291 times) | win  30.8% | avg +0.011R  [-0.06, +0.08]
+  h=16 gate top 30% (p >= 0.411)         4597 trades ( 1524 times) | win  32.5% | avg +0.035R  [-0.02, +0.10]
+  h=16 gate top 40% (p >= 0.383)         6129 trades ( 1705 times) | win  32.6% | avg +0.009R  [-0.04, +0.06]
+  h=16 gate top 50% (p >= 0.359)         7662 trades ( 1846 times) | win  32.2% | avg -0.021R  [-0.07, +0.03]
+  -- h = 32 candles (gate AUC on 2023: 0.518)
+  h=32 every candle, guessed side       15323 trades ( 2189 times) | win  31.4% | avg -0.023R  [-0.05, +0.01]
+  h=32 every candle, coin-flip side     15323 trades ( 2189 times) | win  30.7% | avg -0.085R  [-0.11, -0.06]
+  h=32 gate top 10% (p >= 0.484)         1533 trades (  898 times) | win  29.7% | avg +0.062R  [-0.02, +0.15]
+  h=32 gate top 20% (p >= 0.447)         3065 trades ( 1306 times) | win  29.8% | avg +0.035R  [-0.04, +0.11]
+  h=32 gate top 30% (p >= 0.416)         4597 trades ( 1533 times) | win  30.2% | avg +0.021R  [-0.04, +0.08]
+  h=32 gate top 40% (p >= 0.388)         6129 trades ( 1705 times) | win  30.0% | avg -0.009R  [-0.06, +0.04]
+  h=32 gate top 50% (p >= 0.364)         7662 trades ( 1852 times) | win  30.1% | avg -0.024R  [-0.07, +0.02]
+  -- h = 64 candles (gate AUC on 2023: 0.501)
+  h=64 every candle, guessed side       15323 trades ( 2189 times) | win  30.3% | avg +0.009R  [-0.02, +0.04]
+  h=64 every candle, coin-flip side     15323 trades ( 2189 times) | win  30.2% | avg -0.054R  [-0.08, -0.03]
+  h=64 gate top 10% (p >= 0.431)         1533 trades (  941 times) | win  30.3% | avg +0.156R  [+0.07, +0.24]
+  h=64 gate top 20% (p >= 0.399)         3065 trades ( 1323 times) | win  30.3% | avg +0.099R  [+0.03, +0.17]
+  h=64 gate top 30% (p >= 0.373)         4597 trades ( 1550 times) | win  28.7% | avg +0.025R  [-0.03, +0.08]
+  h=64 gate top 40% (p >= 0.353)         6129 trades ( 1708 times) | win  27.9% | avg -0.023R  [-0.07, +0.02]
+  h=64 gate top 50% (p >= 0.337)         7662 trades ( 1879 times) | win  27.8% | avg -0.042R  [-0.08, -0.00]
+  -> horizon 64 candles, cut-off p >= 0.431 (top 10% of 2023)
+
+=== 2024 (validation), all coins: average result per trade after fees, 95% range ===
+  random entries (4h, pattern.py)       30580 trades ( 2195 times) | win  33.9% | avg -0.154R  [-0.17, -0.14]
+  forward h=64: every candle            14924 trades ( 2132 times) | win  34.4% | avg +0.069R  [+0.04, +0.10]
+  forward h=64: coin-flip side          14924 trades ( 2132 times) | win  31.0% | avg -0.063R  [-0.09, -0.04]
+  forward h=64: gate p >= 0.431          1110 trades (  732 times) | win  28.4% | avg -0.083R  [-0.17, +0.01]  gate AUC 0.485
+  other models (pattern trades, from their own runs):
+  logistic: p >= 0.390                   2760 trades | win  35.7% | avg -0.025R  [-0.11, +0.06]
+  boosting: p >= 0.418                   2169 trades | win  34.9% | avg -0.076R  [-0.18, +0.03]
+  transformer (full): p >= 0.399         2606 trades | win  38.2% | avg +0.034R  [-0.06, +0.12]
+  transformer (cat): p >= 0.425          2034 trades | win  39.7% | avg +0.023R  [-0.08, +0.12]
+
+=== 2024 (validation), ETH only: average result per trade after fees, 95% range ===
+  random entries (4h, pattern.py)        4380 trades ( 2194 times) | win  34.0% | avg -0.175R  [-0.20, -0.15]
+  forward h=64: every candle             2132 trades ( 2132 times) | win  36.3% | avg +0.097R  [+0.04, +0.16]
+  forward h=64: coin-flip side           2132 trades ( 2132 times) | win  31.8% | avg -0.062R  [-0.12, -0.00]
+  forward h=64: gate p >= 0.431             0 trades  gate AUC 0.444
+  other models (pattern trades, from their own runs):
+  logistic: p >= 0.390                    305 trades | win  35.4% | avg -0.042R  [-0.25, +0.17]
+  boosting: p >= 0.418                    307 trades | win  31.9% | avg -0.183R  [-0.40, +0.04]
+  transformer (full): p >= 0.399          373 trades | win  37.8% | avg +0.011R  [-0.18, +0.20]
+  transformer (cat): p >= 0.425           353 trades | win  33.7% | avg -0.183R  [-0.39, +0.04]
+
+=== 2024, for information only (not used to choose): every candle, each horizon ===
+  h=8 every candle, guessed side        15316 trades ( 2188 times) | win  32.0% | avg -0.104R  [-0.14, -0.07]
+  h=16 every candle, guessed side       15260 trades ( 2180 times) | win  34.1% | avg -0.005R  [-0.04, +0.03]
+  h=32 every candle, guessed side       15148 trades ( 2164 times) | win  35.0% | avg +0.070R  [+0.04, +0.10]
+  h=64 every candle, guessed side       14924 trades ( 2132 times) | win  34.4% | avg +0.069R  [+0.04, +0.10]
+
+=== 2024: gate's top-ranked trades (no cut-off) ===
+  all coins: top 10%                     1492 trades (  882 times) | win  29.3% | avg -0.044R  [-0.13, +0.04]
+  all coins: top 20%                     2984 trades ( 1299 times) | win  30.4% | avg -0.007R  [-0.08, +0.06]
+  all coins: top 30%                     4477 trades ( 1533 times) | win  32.2% | avg +0.035R  [-0.02, +0.10]
+  all coins: top 50%                     7462 trades ( 1822 times) | win  32.8% | avg +0.038R  [-0.00, +0.08]
+  ETH only: top 10%                       213 trades (  213 times) | win  41.3% | avg +0.200R  [+0.01, +0.40]
+  ETH only: top 20%                       426 trades (  426 times) | win  33.8% | avg -0.029R  [-0.16, +0.11]
+  ETH only: top 30%                       639 trades (  639 times) | win  31.6% | avg -0.086R  [-0.19, +0.02]
+  ETH only: top 50%                      1066 trades ( 1066 times) | win  33.2% | avg -0.016R  [-0.10, +0.07]
+
+=== 2024, all coins: what the gate took ===
+               trades  win_rate  avg_R
+    direction                         
+    buy             6     0.333 -0.070
+    sell         1104     0.284 -0.083
+             trades  win_rate  avg_R
+    coin                            
+    ADAUSDT     241     0.224 -0.246
+    BNBUSDT      49     0.184 -0.502
+    DOTUSDT      15     0.267 -0.171
+    SOLUSDT     624     0.303 -0.005
+    XRPUSDT     181     0.326 -0.017
+             trades  win_rate  avg_R
+    outcome                         
+    loss        706       0.0 -1.042
+    time         89       0.0  0.294
+    win         315       1.0  1.961
+
+Saved results\forward_7coins_2024.csv and models\forward_7coins.pt
+exit 0
